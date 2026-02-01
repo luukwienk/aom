@@ -1,0 +1,9 @@
+{
+  "name": "saldering-service",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test:curl": "powershell -ExecutionPolicy Bypass -File ./test.ps1"
+  }
+}

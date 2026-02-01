@@ -1,0 +1,278 @@
+[
+  {
+    "schaal": "0 t/m 5",
+    "maxKwh": 5,
+    "perDagExclBtw": 0.0,
+    "perDagInclBtw": 0.0
+  },
+  {
+    "schaal": "6 t/m 250",
+    "maxKwh": 250,
+    "perDagExclBtw": 0.0,
+    "perDagInclBtw": 0.0
+  },
+  {
+    "schaal": "251 t/m 500",
+    "maxKwh": 500,
+    "perDagExclBtw": 0.11047,
+    "perDagInclBtw": 0.13367
+  },
+  {
+    "schaal": "501 t/m 750",
+    "maxKwh": 750,
+    "perDagExclBtw": 0.18411,
+    "perDagInclBtw": 0.22277
+  },
+  {
+    "schaal": "751 t/m 1.000",
+    "maxKwh": 1000,
+    "perDagExclBtw": 0.25742,
+    "perDagInclBtw": 0.31148
+  },
+  {
+    "schaal": "1.001 t/m 1.250",
+    "maxKwh": 1250,
+    "perDagExclBtw": 0.33107,
+    "perDagInclBtw": 0.40059
+  },
+  {
+    "schaal": "1.251 t/m 1.500",
+    "maxKwh": 1500,
+    "perDagExclBtw": 0.40471,
+    "perDagInclBtw": 0.4897
+  },
+  {
+    "schaal": "1.501 t/m 1.750",
+    "maxKwh": 1750,
+    "perDagExclBtw": 0.47836,
+    "perDagInclBtw": 0.57882
+  },
+  {
+    "schaal": "1.751 t/m 2.000",
+    "maxKwh": 2000,
+    "perDagExclBtw": 0.552,
+    "perDagInclBtw": 0.66792
+  },
+  {
+    "schaal": "2.001 t/m 2.250",
+    "maxKwh": 2250,
+    "perDagExclBtw": 0.62564,
+    "perDagInclBtw": 0.75702
+  },
+  {
+    "schaal": "2.251 t/m 2.500",
+    "maxKwh": 2500,
+    "perDagExclBtw": 0.69896,
+    "perDagInclBtw": 0.84574
+  },
+  {
+    "schaal": "2.501 t/m 2.750",
+    "maxKwh": 2750,
+    "perDagExclBtw": 0.7726,
+    "perDagInclBtw": 0.93485
+  },
+  {
+    "schaal": "2.751 t/m 3.000",
+    "maxKwh": 3000,
+    "perDagExclBtw": 0.84625,
+    "perDagInclBtw": 1.02396
+  },
+  {
+    "schaal": "3.001 t/m 3.250",
+    "maxKwh": 3250,
+    "perDagExclBtw": 0.91989,
+    "perDagInclBtw": 1.11307
+  },
+  {
+    "schaal": "3.251 t/m 3.500",
+    "maxKwh": 3500,
+    "perDagExclBtw": 0.99353,
+    "perDagInclBtw": 1.20217
+  },
+  {
+    "schaal": "3.501 t/m 3.750",
+    "maxKwh": 3750,
+    "perDagExclBtw": 1.06718,
+    "perDagInclBtw": 1.29129
+  },
+  {
+    "schaal": "3.751 t/m 4.000",
+    "maxKwh": 4000,
+    "perDagExclBtw": 1.14049,
+    "perDagInclBtw": 1.37999
+  },
+  {
+    "schaal": "4.001 t/m 4.250",
+    "maxKwh": 4250,
+    "perDagExclBtw": 1.21414,
+    "perDagInclBtw": 1.46911
+  },
+  {
+    "schaal": "4.251 t/m 4.500",
+    "maxKwh": 4500,
+    "perDagExclBtw": 1.28778,
+    "perDagInclBtw": 1.55821
+  },
+  {
+    "schaal": "4.501 t/m 4.750",
+    "maxKwh": 4750,
+    "perDagExclBtw": 1.36142,
+    "perDagInclBtw": 1.64732
+  },
+  {
+    "schaal": "4.751 t/m 5.000",
+    "maxKwh": 5000,
+    "perDagExclBtw": 1.43507,
+    "perDagInclBtw": 1.73643
+  },
+  {
+    "schaal": "5.001 t/m 5.250",
+    "maxKwh": 5250,
+    "perDagExclBtw": 1.50838,
+    "perDagInclBtw": 1.82514
+  },
+  {
+    "schaal": "5.251 t/m 5.500",
+    "maxKwh": 5500,
+    "perDagExclBtw": 1.58203,
+    "perDagInclBtw": 1.91426
+  },
+  {
+    "schaal": "5.501 t/m 5.750",
+    "maxKwh": 5750,
+    "perDagExclBtw": 1.65567,
+    "perDagInclBtw": 2.00336
+  },
+  {
+    "schaal": "5.751 t/m 6.000",
+    "maxKwh": 6000,
+    "perDagExclBtw": 1.72932,
+    "perDagInclBtw": 2.09248
+  },
+  {
+    "schaal": "6.001 t/m 6.250",
+    "maxKwh": 6250,
+    "perDagExclBtw": 1.80296,
+    "perDagInclBtw": 2.18158
+  },
+  {
+    "schaal": "6.251 t/m 6.500",
+    "maxKwh": 6500,
+    "perDagExclBtw": 1.8766,
+    "perDagInclBtw": 2.27069
+  },
+  {
+    "schaal": "6.501 t/m 6.750",
+    "maxKwh": 6750,
+    "perDagExclBtw": 1.94992,
+    "perDagInclBtw": 2.3594
+  },
+  {
+    "schaal": "6.751 t/m 7.000",
+    "maxKwh": 7000,
+    "perDagExclBtw": 2.02356,
+    "perDagInclBtw": 2.44851
+  },
+  {
+    "schaal": "7.001 t/m 7.250",
+    "maxKwh": 7250,
+    "perDagExclBtw": 2.09721,
+    "perDagInclBtw": 2.53762
+  },
+  {
+    "schaal": "7.251 t/m 7.500",
+    "maxKwh": 7500,
+    "perDagExclBtw": 2.17085,
+    "perDagInclBtw": 2.62673
+  },
+  {
+    "schaal": "7.501 t/m 7.750",
+    "maxKwh": 7750,
+    "perDagExclBtw": 2.24449,
+    "perDagInclBtw": 2.71583
+  },
+  {
+    "schaal": "7.751 t/m 8.000",
+    "maxKwh": 8000,
+    "perDagExclBtw": 2.31814,
+    "perDagInclBtw": 2.80495
+  },
+  {
+    "schaal": "8.001 t/m 8.250",
+    "maxKwh": 8250,
+    "perDagExclBtw": 2.39145,
+    "perDagInclBtw": 2.89365
+  },
+  {
+    "schaal": "8.251 t/m 8.500",
+    "maxKwh": 8500,
+    "perDagExclBtw": 2.4651,
+    "perDagInclBtw": 2.98277
+  },
+  {
+    "schaal": "8.501 t/m 8.750",
+    "maxKwh": 8750,
+    "perDagExclBtw": 2.53874,
+    "perDagInclBtw": 3.07188
+  },
+  {
+    "schaal": "8.751 t/m 9.000",
+    "maxKwh": 9000,
+    "perDagExclBtw": 2.61238,
+    "perDagInclBtw": 3.16098
+  },
+  {
+    "schaal": "9.001 t/m 9.250",
+    "maxKwh": 9250,
+    "perDagExclBtw": 2.68603,
+    "perDagInclBtw": 3.2501
+  },
+  {
+    "schaal": "9.251 t/m 9.500",
+    "maxKwh": 9500,
+    "perDagExclBtw": 2.75967,
+    "perDagInclBtw": 3.3392
+  },
+  {
+    "schaal": "9.501 t/m 9.750",
+    "maxKwh": 9750,
+    "perDagExclBtw": 2.83299,
+    "perDagInclBtw": 3.42792
+  },
+  {
+    "schaal": "9.751 t/m 10.000",
+    "maxKwh": 10000,
+    "perDagExclBtw": 2.90663,
+    "perDagInclBtw": 3.51702
+  },
+  {
+    "schaal": "10.001 t/m 11.000",
+    "maxKwh": 11000,
+    "perDagExclBtw": 3.09074,
+    "perDagInclBtw": 3.7398
+  },
+  {
+    "schaal": "11.001 t/m 12.000",
+    "maxKwh": 12000,
+    "perDagExclBtw": 3.38499,
+    "perDagInclBtw": 4.09584
+  },
+  {
+    "schaal": "12.001 t/m 13.000",
+    "maxKwh": 13000,
+    "perDagExclBtw": 3.67923,
+    "perDagInclBtw": 4.45187
+  },
+  {
+    "schaal": "13.001 t/m 14.000",
+    "maxKwh": 14000,
+    "perDagExclBtw": 3.97381,
+    "perDagInclBtw": 4.80831
+  },
+  {
+    "schaal": "14.001 t/m 15.000",
+    "maxKwh": 15000,
+    "perDagExclBtw": 4.26805,
+    "perDagInclBtw": 5.16434
+  }
+]

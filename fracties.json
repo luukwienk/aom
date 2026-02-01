@@ -1,0 +1,2192 @@
+{
+  "2026-01-01": {
+    "leveringNormaal": 1.0,
+    "leveringDal": 1.0,
+    "terugleveringNormaal": 1.0,
+    "terugleveringDal": 1.0
+  },
+  "2026-01-02": {
+    "leveringNormaal": 1.0,
+    "leveringDal": 0.9926900624267588,
+    "terugleveringNormaal": 1.0,
+    "terugleveringDal": 0.9991267047157946
+  },
+  "2026-01-03": {
+    "leveringNormaal": 1.0,
+    "leveringDal": 0.9849451227075819,
+    "terugleveringNormaal": 1.0,
+    "terugleveringDal": 0.9980960724689222
+  },
+  "2026-01-04": {
+    "leveringNormaal": 1.0,
+    "leveringDal": 0.9772287120284707,
+    "terugleveringNormaal": 1.0,
+    "terugleveringDal": 0.9971203356055293
+  },
+  "2026-01-05": {
+    "leveringNormaal": 0.9937781786924916,
+    "leveringDal": 0.9752845008526827,
+    "terugleveringNormaal": 0.999573211181867,
+    "terugleveringDal": 0.9971161219174735
+  },
+  "2026-01-06": {
+    "leveringNormaal": 0.9874997387946922,
+    "leveringDal": 0.973427533094108,
+    "terugleveringNormaal": 0.9990563111665446,
+    "terugleveringDal": 0.9971145225067245
+  },
+  "2026-01-07": {
+    "leveringNormaal": 0.9814021603807653,
+    "leveringDal": 0.9715715813392862,
+    "terugleveringNormaal": 0.9986121649506803,
+    "terugleveringDal": 0.9971126233877505
+  },
+  "2026-01-08": {
+    "leveringNormaal": 0.9752163934304917,
+    "leveringDal": 0.9697012201992266,
+    "terugleveringNormaal": 0.9981235611860941,
+    "terugleveringDal": 0.9971107234031404
+  },
+  "2026-01-09": {
+    "leveringNormaal": 0.9689730157615888,
+    "leveringDal": 0.9678531069887815,
+    "terugleveringNormaal": 0.9976704188086407,
+    "terugleveringDal": 0.9971086239984208
+  },
+  "2026-01-10": {
+    "leveringNormaal": 0.9687767521780367,
+    "leveringDal": 0.9598223633941283,
+    "terugleveringNormaal": 0.9976693595865932,
+    "terugleveringDal": 0.9959145238158971
+  },
+  "2026-01-11": {
+    "leveringNormaal": 0.9687767521780367,
+    "leveringDal": 0.9518192929887666,
+    "terugleveringNormaal": 0.9976693595865932,
+    "terugleveringDal": 0.9947416327427101
+  },
+  "2026-01-12": {
+    "leveringNormaal": 0.9625561016071995,
+    "leveringDal": 0.9496482742701949,
+    "terugleveringNormaal": 0.9971429548450083,
+    "terugleveringDal": 0.9947338874174688
+  },
+  "2026-01-13": {
+    "leveringNormaal": 0.9563569791578634,
+    "leveringDal": 0.947667983194134,
+    "terugleveringNormaal": 0.9965262465096251,
+    "terugleveringDal": 0.9947320885009132
+  },
+  "2026-01-14": {
+    "leveringNormaal": 0.9500463068476432,
+    "leveringDal": 0.9456452100719054,
+    "terugleveringNormaal": 0.9959837642811185,
+    "terugleveringDal": 0.9947302885311526
+  },
+  "2026-01-15": {
+    "leveringNormaal": 0.9438156981028057,
+    "leveringDal": 0.943642577268005,
+    "terugleveringNormaal": 0.9953884674292766,
+    "terugleveringDal": 0.9947283890902244
+  },
+  "2026-01-16": {
+    "leveringNormaal": 0.9373634607421416,
+    "leveringDal": 0.9416613459277257,
+    "terugleveringNormaal": 0.9948315881828022,
+    "terugleveringDal": 0.9947263896513759
+  },
+  "2026-01-17": {
+    "leveringNormaal": 0.9369533748513631,
+    "leveringDal": 0.9335434726548959,
+    "terugleveringNormaal": 0.9948286849321373,
+    "terugleveringDal": 0.9932758208539121
+  },
+  "2026-01-18": {
+    "leveringNormaal": 0.9369533748513631,
+    "leveringDal": 0.9250563918975987,
+    "terugleveringNormaal": 0.9948286849321373,
+    "terugleveringDal": 0.991852176049955
+  },
+  "2026-01-19": {
+    "leveringNormaal": 0.93107050699951,
+    "leveringDal": 0.922737079122951,
+    "terugleveringNormaal": 0.9941861778758434,
+    "terugleveringDal": 0.9918387513664579
+  },
+  "2026-01-20": {
+    "leveringNormaal": 0.924832402737572,
+    "leveringDal": 0.920829490342449,
+    "terugleveringNormaal": 0.9934602711321324,
+    "terugleveringDal": 0.9918368514249761
+  },
+  "2026-01-21": {
+    "leveringNormaal": 0.9184054042890634,
+    "leveringDal": 0.9188719218341049,
+    "terugleveringNormaal": 0.9928085331435124,
+    "terugleveringDal": 0.9918332646022269
+  },
+  "2026-01-22": {
+    "leveringNormaal": 0.9125762005178283,
+    "leveringDal": 0.916923951495197,
+    "terugleveringNormaal": 0.9920892349334874,
+    "terugleveringDal": 0.991830061438034
+  },
+  "2026-01-23": {
+    "leveringNormaal": 0.9065642731588865,
+    "leveringDal": 0.9149887814506659,
+    "terugleveringNormaal": 0.9913974078655384,
+    "terugleveringDal": 0.991826960719953
+  },
+  "2026-01-24": {
+    "leveringNormaal": 0.9059934704544608,
+    "leveringDal": 0.9076532952040929,
+    "terugleveringNormaal": 0.9913913886875544,
+    "terugleveringDal": 0.9900531083163101
+  },
+  "2026-01-25": {
+    "leveringNormaal": 0.9059934704544608,
+    "leveringDal": 0.8996520620950313,
+    "terugleveringNormaal": 0.9913913886875544,
+    "terugleveringDal": 0.9882910842446008
+  },
+  "2026-01-26": {
+    "leveringNormaal": 0.9006237156036981,
+    "leveringDal": 0.8972318264052783,
+    "terugleveringNormaal": 0.9905941212633136,
+    "terugleveringDal": 0.988268065479244
+  },
+  "2026-01-27": {
+    "leveringNormaal": 0.8945339086418552,
+    "leveringDal": 0.8954034213163502,
+    "terugleveringNormaal": 0.989701874102987,
+    "terugleveringDal": 0.9882662585260942
+  },
+  "2026-01-28": {
+    "leveringNormaal": 0.8885210789992996,
+    "leveringDal": 0.8935700400197846,
+    "terugleveringNormaal": 0.9888724567289695,
+    "terugleveringDal": 0.9882624821808839
+  },
+  "2026-01-29": {
+    "leveringNormaal": 0.8828492959996989,
+    "leveringDal": 0.8917557425244641,
+    "terugleveringNormaal": 0.9879744349919524,
+    "terugleveringDal": 0.9882593752906108
+  },
+  "2026-01-30": {
+    "leveringNormaal": 0.8771353099445507,
+    "leveringDal": 0.8899617204709879,
+    "terugleveringNormaal": 0.9870913276623374,
+    "terugleveringDal": 0.9882560778009722
+  },
+  "2026-01-31": {
+    "leveringNormaal": 0.8764235758099775,
+    "leveringDal": 0.8834212600812564,
+    "terugleveringNormaal": 0.987079857258764,
+    "terugleveringDal": 0.986037261240739
+  },
+  "2026-02-01": {
+    "leveringNormaal": 0.8764235758099775,
+    "leveringDal": 0.876098032972096,
+    "terugleveringNormaal": 0.987079857258764,
+    "terugleveringDal": 0.9838017107101567
+  },
+  "2026-02-02": {
+    "leveringNormaal": 0.8716217393524819,
+    "leveringDal": 0.87364306075504,
+    "terugleveringNormaal": 0.9860700827288095,
+    "terugleveringDal": 0.9837631658046952
+  },
+  "2026-02-03": {
+    "leveringNormaal": 0.8660860431046654,
+    "leveringDal": 0.8718543024848385,
+    "terugleveringNormaal": 0.9849466831298683,
+    "terugleveringDal": 0.9837613561914391
+  },
+  "2026-02-04": {
+    "leveringNormaal": 0.8605776433443011,
+    "leveringDal": 0.8700453962258985,
+    "terugleveringNormaal": 0.9838629810433299,
+    "terugleveringDal": 0.9837594579506481
+  },
+  "2026-02-05": {
+    "leveringNormaal": 0.854951080334113,
+    "leveringDal": 0.8682320043921633,
+    "terugleveringNormaal": 0.9826941150078367,
+    "terugleveringDal": 0.9837576564548605
+  },
+  "2026-02-06": {
+    "leveringNormaal": 0.8494341140044578,
+    "leveringDal": 0.866397575521626,
+    "terugleveringNormaal": 0.9815184650472328,
+    "terugleveringDal": 0.983755659845887
+  },
+  "2026-02-07": {
+    "leveringNormaal": 0.8485977521010858,
+    "leveringDal": 0.8602531187947372,
+    "terugleveringNormaal": 0.9814966528943437,
+    "terugleveringDal": 0.9808448760270183
+  },
+  "2026-02-08": {
+    "leveringNormaal": 0.8485977521010858,
+    "leveringDal": 0.8531035196963098,
+    "terugleveringNormaal": 0.9814966528943437,
+    "terugleveringDal": 0.9778611901236557
+  },
+  "2026-02-09": {
+    "leveringNormaal": 0.8443167442804216,
+    "leveringDal": 0.8506035525098029,
+    "terugleveringNormaal": 0.9801603092490478,
+    "terugleveringDal": 0.9777935962133345
+  },
+  "2026-02-10": {
+    "leveringNormaal": 0.8393341668306804,
+    "leveringDal": 0.8488382097119079,
+    "terugleveringNormaal": 0.978702149464864,
+    "terugleveringDal": 0.9777917008424465
+  },
+  "2026-02-11": {
+    "leveringNormaal": 0.834092167066646,
+    "leveringDal": 0.8470445969875915,
+    "terugleveringNormaal": 0.9772792526425387,
+    "terugleveringDal": 0.9777898988000188
+  },
+  "2026-02-12": {
+    "leveringNormaal": 0.8287936293029942,
+    "leveringDal": 0.845269962465785,
+    "terugleveringNormaal": 0.9757708148760675,
+    "terugleveringDal": 0.9777881967473417
+  },
+  "2026-02-13": {
+    "leveringNormaal": 0.8234916287033632,
+    "leveringDal": 0.8434713386615423,
+    "terugleveringNormaal": 0.974244440078087,
+    "terugleveringDal": 0.9777863991464845
+  },
+  "2026-02-14": {
+    "leveringNormaal": 0.8225455729992935,
+    "leveringDal": 0.837650236246233,
+    "terugleveringNormaal": 0.9742049650610115,
+    "terugleveringDal": 0.974079373389785
+  },
+  "2026-02-15": {
+    "leveringNormaal": 0.8225455729992935,
+    "leveringDal": 0.8305808921175083,
+    "terugleveringNormaal": 0.9742049650610115,
+    "terugleveringDal": 0.9702377857527757
+  },
+  "2026-02-16": {
+    "leveringNormaal": 0.81828285119818,
+    "leveringDal": 0.8279863664710878,
+    "terugleveringNormaal": 0.9725080615135832,
+    "terugleveringDal": 0.9701211679089017
+  },
+  "2026-02-17": {
+    "leveringNormaal": 0.8132863395571621,
+    "leveringDal": 0.8262640664849836,
+    "terugleveringNormaal": 0.970681461880518,
+    "terugleveringDal": 0.9701185742296274
+  },
+  "2026-02-18": {
+    "leveringNormaal": 0.8082710983226139,
+    "leveringDal": 0.8245276037931779,
+    "terugleveringNormaal": 0.9688964161266909,
+    "terugleveringDal": 0.9701167535535049
+  },
+  "2026-02-19": {
+    "leveringNormaal": 0.8032419121835362,
+    "leveringDal": 0.8228376617751226,
+    "terugleveringNormaal": 0.9670449973482335,
+    "terugleveringDal": 0.9701150507902855
+  },
+  "2026-02-20": {
+    "leveringNormaal": 0.7980232142849985,
+    "leveringDal": 0.8210669068995383,
+    "terugleveringNormaal": 0.9651895201177701,
+    "terugleveringDal": 0.9701133510149959
+  },
+  "2026-02-21": {
+    "leveringNormaal": 0.7969481964692214,
+    "leveringDal": 0.8154496387031618,
+    "terugleveringNormaal": 0.9651246805550998,
+    "terugleveringDal": 0.96571090897907
+  },
+  "2026-02-22": {
+    "leveringNormaal": 0.7969481964692214,
+    "leveringDal": 0.8088065194035525,
+    "terugleveringNormaal": 0.9651246805550998,
+    "terugleveringDal": 0.9610955213292499
+  },
+  "2026-02-23": {
+    "leveringNormaal": 0.7928875834905194,
+    "leveringDal": 0.8061009716086159,
+    "terugleveringNormaal": 0.9631011539500213,
+    "terugleveringDal": 0.9609130877706824
+  },
+  "2026-02-24": {
+    "leveringNormaal": 0.7879700219031839,
+    "leveringDal": 0.8043257109558577,
+    "terugleveringNormaal": 0.9609072598336046,
+    "terugleveringDal": 0.9609102882496805
+  },
+  "2026-02-25": {
+    "leveringNormaal": 0.7833558691514437,
+    "leveringDal": 0.8025398633735282,
+    "terugleveringNormaal": 0.9587312771214138,
+    "terugleveringDal": 0.960908545547257
+  },
+  "2026-02-26": {
+    "leveringNormaal": 0.7785789714534145,
+    "leveringDal": 0.8007734522712755,
+    "terugleveringNormaal": 0.9565010497856856,
+    "terugleveringDal": 0.9609067536705252
+  },
+  "2026-02-27": {
+    "leveringNormaal": 0.7738409434469734,
+    "leveringDal": 0.7989372473275355,
+    "terugleveringNormaal": 0.9542641953926895,
+    "terugleveringDal": 0.9609048579026992
+  },
+  "2026-02-28": {
+    "leveringNormaal": 0.7727654744851142,
+    "leveringDal": 0.7936552330224192,
+    "terugleveringNormaal": 0.9541614613154572,
+    "terugleveringDal": 0.9557215361646917
+  },
+  "2026-03-01": {
+    "leveringNormaal": 0.7727654744851142,
+    "leveringDal": 0.7875743113287222,
+    "terugleveringNormaal": 0.9541614613154572,
+    "terugleveringDal": 0.9502153353960403
+  },
+  "2026-03-02": {
+    "leveringNormaal": 0.7692538850000662,
+    "leveringDal": 0.7848546966406433,
+    "terugleveringNormaal": 0.9517766213775781,
+    "terugleveringDal": 0.9499387430232332
+  },
+  "2026-03-03": {
+    "leveringNormaal": 0.7646057492986306,
+    "leveringDal": 0.7830369558184096,
+    "terugleveringNormaal": 0.949170595151626,
+    "terugleveringDal": 0.949936753458864
+  },
+  "2026-03-04": {
+    "leveringNormaal": 0.7601416609131092,
+    "leveringDal": 0.7811829426201574,
+    "terugleveringNormaal": 0.9465545222643672,
+    "terugleveringDal": 0.9499350388042541
+  },
+  "2026-03-05": {
+    "leveringNormaal": 0.7556847525000391,
+    "leveringDal": 0.7793329524524865,
+    "terugleveringNormaal": 0.9438840662773765,
+    "terugleveringDal": 0.949933149219161
+  },
+  "2026-03-06": {
+    "leveringNormaal": 0.7512014143598699,
+    "leveringDal": 0.7774763763794658,
+    "terugleveringNormaal": 0.94119986601569,
+    "terugleveringDal": 0.9499314395690915
+  },
+  "2026-03-07": {
+    "leveringNormaal": 0.7500750268212067,
+    "leveringDal": 0.7725304596743507,
+    "terugleveringNormaal": 0.9410412927756502,
+    "terugleveringDal": 0.94387784296366
+  },
+  "2026-03-08": {
+    "leveringNormaal": 0.7500750268212067,
+    "leveringDal": 0.7665664109549257,
+    "terugleveringNormaal": 0.9410412927756502,
+    "terugleveringDal": 0.937396450903127
+  },
+  "2026-03-09": {
+    "leveringNormaal": 0.7467241767289713,
+    "leveringDal": 0.7638831992339519,
+    "terugleveringNormaal": 0.9382901953429724,
+    "terugleveringDal": 0.9369874147784503
+  },
+  "2026-03-10": {
+    "leveringNormaal": 0.7421529753624638,
+    "leveringDal": 0.7621806287000364,
+    "terugleveringNormaal": 0.9352802409902946,
+    "terugleveringDal": 0.9369857152211849
+  },
+  "2026-03-11": {
+    "leveringNormaal": 0.737785964543979,
+    "leveringDal": 0.7603938929730198,
+    "terugleveringNormaal": 0.9322445798307132,
+    "terugleveringDal": 0.9369840156639195
+  },
+  "2026-03-12": {
+    "leveringNormaal": 0.7336757509037646,
+    "leveringDal": 0.7586123584490978,
+    "terugleveringNormaal": 0.9291415751199442,
+    "terugleveringDal": 0.936982222432834
+  },
+  "2026-03-13": {
+    "leveringNormaal": 0.7295895020181671,
+    "leveringDal": 0.7568242074571052,
+    "terugleveringNormaal": 0.9260094505252724,
+    "terugleveringDal": 0.9369806102490912
+  },
+  "2026-03-14": {
+    "leveringNormaal": 0.728470761829746,
+    "leveringDal": 0.752250055499495,
+    "terugleveringNormaal": 0.9257764526060279,
+    "terugleveringDal": 0.9300310697377182
+  },
+  "2026-03-15": {
+    "leveringNormaal": 0.728470761829746,
+    "leveringDal": 0.7464486895123492,
+    "terugleveringNormaal": 0.9257764526060279,
+    "terugleveringDal": 0.9224787858295453
+  },
+  "2026-03-16": {
+    "leveringNormaal": 0.7253969816776761,
+    "leveringDal": 0.7437523305117971,
+    "terugleveringNormaal": 0.9226187312762768,
+    "terugleveringDal": 0.921888111510608
+  },
+  "2026-03-17": {
+    "leveringNormaal": 0.7213031730569233,
+    "leveringDal": 0.7421433659907314,
+    "terugleveringNormaal": 0.9191231863741921,
+    "terugleveringDal": 0.9218861199469487
+  },
+  "2026-03-18": {
+    "leveringNormaal": 0.7173618799549114,
+    "leveringDal": 0.7404814347939818,
+    "terugleveringNormaal": 0.9155922316255332,
+    "terugleveringDal": 0.9218842970844343
+  },
+  "2026-03-19": {
+    "leveringNormaal": 0.7137113962456997,
+    "leveringDal": 0.7388477309613636,
+    "terugleveringNormaal": 0.911979359091867,
+    "terugleveringDal": 0.9218821212021546
+  },
+  "2026-03-20": {
+    "leveringNormaal": 0.7100635072776874,
+    "leveringDal": 0.7372075416670412,
+    "terugleveringNormaal": 0.9083178676253695,
+    "terugleveringDal": 0.9218796063674826
+  },
+  "2026-03-21": {
+    "leveringNormaal": 0.7089844980502229,
+    "leveringDal": 0.7329327870681365,
+    "terugleveringNormaal": 0.9079800442363034,
+    "terugleveringDal": 0.9138722353029551
+  },
+  "2026-03-22": {
+    "leveringNormaal": 0.7089844980502229,
+    "leveringDal": 0.7273275325300533,
+    "terugleveringNormaal": 0.9079800442363034,
+    "terugleveringDal": 0.9049937854475939
+  },
+  "2026-03-23": {
+    "leveringNormaal": 0.7063776900112735,
+    "leveringDal": 0.7245481759553566,
+    "terugleveringNormaal": 0.9043218611459006,
+    "terugleveringDal": 0.9041417862406546
+  },
+  "2026-03-24": {
+    "leveringNormaal": 0.7027323407677987,
+    "leveringDal": 0.7229023934167182,
+    "terugleveringNormaal": 0.9002106154281058,
+    "terugleveringDal": 0.9041382780044517
+  },
+  "2026-03-25": {
+    "leveringNormaal": 0.6989929256033945,
+    "leveringDal": 0.7212729376409766,
+    "terugleveringNormaal": 0.8960526492779904,
+    "terugleveringDal": 0.9041335373480598
+  },
+  "2026-03-26": {
+    "leveringNormaal": 0.695190528766864,
+    "leveringDal": 0.7196491667155206,
+    "terugleveringNormaal": 0.8918359949681244,
+    "terugleveringDal": 0.9041277491654717
+  },
+  "2026-03-27": {
+    "leveringNormaal": 0.6912901535876327,
+    "leveringDal": 0.7179862543827,
+    "terugleveringNormaal": 0.8875929410067458,
+    "terugleveringDal": 0.904121446128253
+  },
+  "2026-03-28": {
+    "leveringNormaal": 0.6900623754280939,
+    "leveringDal": 0.7135251241927434,
+    "terugleveringNormaal": 0.8871134916482588,
+    "terugleveringDal": 0.8951016590126996
+  },
+  "2026-03-29": {
+    "leveringNormaal": 0.6900623754280939,
+    "leveringDal": 0.7082265309905827,
+    "terugleveringNormaal": 0.8871134916482588,
+    "terugleveringDal": 0.8849609418286933
+  },
+  "2026-03-30": {
+    "leveringNormaal": 0.6900623754280939,
+    "leveringDal": 0.7030273654781745,
+    "terugleveringNormaal": 0.8871134916482588,
+    "terugleveringDal": 0.8744048315411321
+  },
+  "2026-03-31": {
+    "leveringNormaal": 0.6864137493888993,
+    "leveringDal": 0.7013061773532572,
+    "terugleveringNormaal": 0.8824456800406196,
+    "terugleveringDal": 0.8744032244299401
+  },
+  "2026-04-01": {
+    "leveringNormaal": 0.6826167220806073,
+    "leveringDal": 0.6996173238382093,
+    "terugleveringNormaal": 0.8777185757785757,
+    "terugleveringDal": 0.8744014692169829
+  },
+  "2026-04-02": {
+    "leveringNormaal": 0.6786309218568078,
+    "leveringDal": 0.6979200177359357,
+    "terugleveringNormaal": 0.8729480435980681,
+    "terugleveringDal": 0.8743997632132195
+  },
+  "2026-04-03": {
+    "leveringNormaal": 0.6746844687719723,
+    "leveringDal": 0.6961936861033559,
+    "terugleveringNormaal": 0.8681671211907039,
+    "terugleveringDal": 0.8743975632257611
+  },
+  "2026-04-04": {
+    "leveringNormaal": 0.6734037534026482,
+    "leveringDal": 0.6920017834691211,
+    "terugleveringNormaal": 0.8675334500092629,
+    "terugleveringDal": 0.8648106713843958
+  },
+  "2026-04-05": {
+    "leveringNormaal": 0.6734037534026482,
+    "leveringDal": 0.6870380652944093,
+    "terugleveringNormaal": 0.8675334500092629,
+    "terugleveringDal": 0.8537073317410532
+  },
+  "2026-04-06": {
+    "leveringNormaal": 0.6712242540595977,
+    "leveringDal": 0.6844408257885884,
+    "terugleveringNormaal": 0.8631264383725493,
+    "terugleveringDal": 0.8520653310197555
+  },
+  "2026-04-07": {
+    "leveringNormaal": 0.6689933671592494,
+    "leveringDal": 0.6818924470939647,
+    "terugleveringNormaal": 0.8586829764644747,
+    "terugleveringDal": 0.8502664569853144
+  },
+  "2026-04-08": {
+    "leveringNormaal": 0.6655829925049249,
+    "leveringDal": 0.6802997761639902,
+    "terugleveringNormaal": 0.8534479499649218,
+    "terugleveringDal": 0.8502647555678636
+  },
+  "2026-04-09": {
+    "leveringNormaal": 0.6620617619678653,
+    "leveringDal": 0.6786909625152332,
+    "terugleveringNormaal": 0.8481359356253152,
+    "terugleveringDal": 0.850262883956047
+  },
+  "2026-04-10": {
+    "leveringNormaal": 0.6586618899765925,
+    "leveringDal": 0.677066025465471,
+    "terugleveringNormaal": 0.8427684385975592,
+    "terugleveringDal": 0.8502611525662029
+  },
+  "2026-04-11": {
+    "leveringNormaal": 0.6575199362250637,
+    "leveringDal": 0.6735586019690893,
+    "terugleveringNormaal": 0.8419177370605875,
+    "terugleveringDal": 0.8395891902981929
+  },
+  "2026-04-12": {
+    "leveringNormaal": 0.6575199362250637,
+    "leveringDal": 0.6691515399841738,
+    "terugleveringNormaal": 0.8419177370605875,
+    "terugleveringDal": 0.8268075220246626
+  },
+  "2026-04-13": {
+    "leveringNormaal": 0.6555781405185703,
+    "leveringDal": 0.6666696277029229,
+    "terugleveringNormaal": 0.8370443419895032,
+    "terugleveringDal": 0.8245625973650115
+  },
+  "2026-04-14": {
+    "leveringNormaal": 0.6526533676883233,
+    "leveringDal": 0.6651412902031966,
+    "terugleveringNormaal": 0.8311861194848993,
+    "terugleveringDal": 0.8245602904127273
+  },
+  "2026-04-15": {
+    "leveringNormaal": 0.6497907652611179,
+    "leveringDal": 0.6635981108800058,
+    "terugleveringNormaal": 0.825215256065494,
+    "terugleveringDal": 0.8245576059906276
+  },
+  "2026-04-16": {
+    "leveringNormaal": 0.6468318164311473,
+    "leveringDal": 0.6620180284223648,
+    "terugleveringNormaal": 0.8191872957249541,
+    "terugleveringDal": 0.8245545686770128
+  },
+  "2026-04-17": {
+    "leveringNormaal": 0.6438562360616608,
+    "leveringDal": 0.6604214919119508,
+    "terugleveringNormaal": 0.8131293651341185,
+    "terugleveringDal": 0.8245515085315078
+  },
+  "2026-04-18": {
+    "leveringNormaal": 0.642797671885881,
+    "leveringDal": 0.6570285909696112,
+    "terugleveringNormaal": 0.811988329038852,
+    "terugleveringDal": 0.8129949041236193
+  },
+  "2026-04-19": {
+    "leveringNormaal": 0.642797671885881,
+    "leveringDal": 0.6526920661648867,
+    "terugleveringNormaal": 0.811988329038852,
+    "terugleveringDal": 0.7987981014888296
+  },
+  "2026-04-20": {
+    "leveringNormaal": 0.6405818883973535,
+    "leveringDal": 0.6502029048108415,
+    "terugleveringNormaal": 0.8068280463613245,
+    "terugleveringDal": 0.7958976360225141
+  },
+  "2026-04-21": {
+    "leveringNormaal": 0.6375490537982396,
+    "leveringDal": 0.6486339766822483,
+    "terugleveringNormaal": 0.8004566655662119,
+    "terugleveringDal": 0.7958934088632893
+  },
+  "2026-04-22": {
+    "leveringNormaal": 0.6347822910732985,
+    "leveringDal": 0.6470343395414908,
+    "terugleveringNormaal": 0.7940377734088367,
+    "terugleveringDal": 0.7958884036737419
+  },
+  "2026-04-23": {
+    "leveringNormaal": 0.6318662414615253,
+    "leveringDal": 0.6454150683463424,
+    "terugleveringNormaal": 0.7876481903514829,
+    "terugleveringDal": 0.795882875681065
+  },
+  "2026-04-24": {
+    "leveringNormaal": 0.6288307675840376,
+    "leveringDal": 0.6438153414327015,
+    "terugleveringNormaal": 0.7813118648410471,
+    "terugleveringDal": 0.7958766860231772
+  },
+  "2026-04-25": {
+    "leveringNormaal": 0.627689840558613,
+    "leveringDal": 0.6403831730079423,
+    "terugleveringNormaal": 0.7799186602038116,
+    "terugleveringDal": 0.7844008639997286
+  },
+  "2026-04-26": {
+    "leveringNormaal": 0.627689840558613,
+    "leveringDal": 0.636159870015185,
+    "terugleveringNormaal": 0.7799186602038116,
+    "terugleveringDal": 0.7699241723461726
+  },
+  "2026-04-27": {
+    "leveringNormaal": 0.6258906685854078,
+    "leveringDal": 0.6337430666025304,
+    "terugleveringNormaal": 0.7749220001937883,
+    "terugleveringDal": 0.7665448932348861
+  },
+  "2026-04-28": {
+    "leveringNormaal": 0.6258906685854078,
+    "leveringDal": 0.6297706994559262,
+    "terugleveringNormaal": 0.7749220001937883,
+    "terugleveringDal": 0.7516461389730974
+  },
+  "2026-04-29": {
+    "leveringNormaal": 0.6234057386765935,
+    "leveringDal": 0.6282653532817375,
+    "terugleveringNormaal": 0.768475049563001,
+    "terugleveringDal": 0.7516377128466439
+  },
+  "2026-04-30": {
+    "leveringNormaal": 0.6209880572504031,
+    "leveringDal": 0.6267718430760627,
+    "terugleveringNormaal": 0.7620570878857685,
+    "terugleveringDal": 0.7516286870626766
+  },
+  "2026-05-01": {
+    "leveringNormaal": 0.6182582230494138,
+    "leveringDal": 0.6252888080590022,
+    "terugleveringNormaal": 0.7556560546344318,
+    "terugleveringDal": 0.7516185600758116
+  },
+  "2026-05-02": {
+    "leveringNormaal": 0.6171299709117242,
+    "leveringDal": 0.6222894720101876,
+    "terugleveringNormaal": 0.7540810305806859,
+    "terugleveringDal": 0.7405844586971302
+  },
+  "2026-05-03": {
+    "leveringNormaal": 0.6171299709117242,
+    "leveringDal": 0.6184271950267773,
+    "terugleveringNormaal": 0.7540810305806859,
+    "terugleveringDal": 0.7257725679729724
+  },
+  "2026-05-04": {
+    "leveringNormaal": 0.6157123512956083,
+    "leveringDal": 0.6161146318825537,
+    "terugleveringNormaal": 0.7490946988925543,
+    "terugleveringDal": 0.7216384950051483
+  },
+  "2026-05-05": {
+    "leveringNormaal": 0.6133138666972884,
+    "leveringDal": 0.614735221805155,
+    "terugleveringNormaal": 0.7424539596901998,
+    "terugleveringDal": 0.7216257604270996
+  },
+  "2026-05-06": {
+    "leveringNormaal": 0.6109578953026576,
+    "leveringDal": 0.6133351575710255,
+    "terugleveringNormaal": 0.7357384996601702,
+    "terugleveringDal": 0.7216120924439732
+  },
+  "2026-05-07": {
+    "leveringNormaal": 0.6100579740763733,
+    "leveringDal": 0.6105313391012614,
+    "terugleveringNormaal": 0.7339454331473735,
+    "terugleveringDal": 0.7105785906344061
+  },
+  "2026-05-08": {
+    "leveringNormaal": 0.6077090963964373,
+    "leveringDal": 0.6091411567716143,
+    "terugleveringNormaal": 0.7271863781536729,
+    "terugleveringDal": 0.7105632128844479
+  },
+  "2026-05-09": {
+    "leveringNormaal": 0.6067382906114966,
+    "leveringDal": 0.6064727468910258,
+    "terugleveringNormaal": 0.7253258415039813,
+    "terugleveringDal": 0.6997513251807678
+  },
+  "2026-05-10": {
+    "leveringNormaal": 0.6067382906114966,
+    "leveringDal": 0.6029578760819989,
+    "terugleveringNormaal": 0.7253258415039813,
+    "terugleveringDal": 0.6843897685848315
+  },
+  "2026-05-11": {
+    "leveringNormaal": 0.605298439346104,
+    "leveringDal": 0.6007465967092354,
+    "terugleveringNormaal": 0.7202412315943507,
+    "terugleveringDal": 0.6794439649181803
+  },
+  "2026-05-12": {
+    "leveringNormaal": 0.60291776562157,
+    "leveringDal": 0.5993979589266368,
+    "terugleveringNormaal": 0.7132203658988057,
+    "terugleveringDal": 0.6794251487663276
+  },
+  "2026-05-13": {
+    "leveringNormaal": 0.6005433765515766,
+    "leveringDal": 0.5980160968623245,
+    "terugleveringNormaal": 0.7061312553802963,
+    "terugleveringDal": 0.6794050481645313
+  },
+  "2026-05-14": {
+    "leveringNormaal": 0.5980786385117417,
+    "leveringDal": 0.5966120266126229,
+    "terugleveringNormaal": 0.6990658100975871,
+    "terugleveringDal": 0.6793844977295134
+  },
+  "2026-05-15": {
+    "leveringNormaal": 0.5967325664124566,
+    "leveringDal": 0.5944089540211505,
+    "terugleveringNormaal": 0.6941999720754328,
+    "terugleveringDal": 0.6742201775548606
+  },
+  "2026-05-16": {
+    "leveringNormaal": 0.5958366401969634,
+    "leveringDal": 0.5919136381041817,
+    "terugleveringNormaal": 0.6920544109521917,
+    "terugleveringDal": 0.6635023290295886
+  },
+  "2026-05-17": {
+    "leveringNormaal": 0.5958366401969634,
+    "leveringDal": 0.588634632635445,
+    "terugleveringNormaal": 0.6920544109521917,
+    "terugleveringDal": 0.6475376807227136
+  },
+  "2026-05-18": {
+    "leveringNormaal": 0.5958366401969634,
+    "leveringDal": 0.5853260583885797,
+    "terugleveringNormaal": 0.6920544109521917,
+    "terugleveringDal": 0.6313979539227507
+  },
+  "2026-05-19": {
+    "leveringNormaal": 0.5935577601175168,
+    "leveringDal": 0.5839972254058138,
+    "terugleveringNormaal": 0.6849402209871378,
+    "terugleveringDal": 0.6313725945760703
+  },
+  "2026-05-20": {
+    "leveringNormaal": 0.591296133218823,
+    "leveringDal": 0.5826329366689047,
+    "terugleveringNormaal": 0.6777610829000342,
+    "terugleveringDal": 0.6313458566251143
+  },
+  "2026-05-21": {
+    "leveringNormaal": 0.5889734563358414,
+    "leveringDal": 0.5812613950962314,
+    "terugleveringNormaal": 0.6705874258701306,
+    "terugleveringDal": 0.6313189159750088
+  },
+  "2026-05-22": {
+    "leveringNormaal": 0.5866906810168923,
+    "leveringDal": 0.5799094830563932,
+    "terugleveringNormaal": 0.6634394414503283,
+    "terugleveringDal": 0.631290525101849
+  },
+  "2026-05-23": {
+    "leveringNormaal": 0.5857553880009926,
+    "leveringDal": 0.5774191830705963,
+    "terugleveringNormaal": 0.6610166333237377,
+    "terugleveringDal": 0.621192665830006
+  },
+  "2026-05-24": {
+    "leveringNormaal": 0.5857553880009926,
+    "leveringDal": 0.5740705641135677,
+    "terugleveringNormaal": 0.6610166333237377,
+    "terugleveringDal": 0.6051209875663129
+  },
+  "2026-05-25": {
+    "leveringNormaal": 0.5844255414461298,
+    "leveringDal": 0.5719003562006314,
+    "terugleveringNormaal": 0.6561909099499008,
+    "terugleveringDal": 0.598639937266341
+  },
+  "2026-05-26": {
+    "leveringNormaal": 0.5830827019987224,
+    "leveringDal": 0.5696467747513589,
+    "terugleveringNormaal": 0.6514470342617181,
+    "terugleveringDal": 0.5918299726499224
+  },
+  "2026-05-27": {
+    "leveringNormaal": 0.580812292232881,
+    "leveringDal": 0.5682857815165011,
+    "terugleveringNormaal": 0.6441431421926082,
+    "terugleveringDal": 0.5917959087655724
+  },
+  "2026-05-28": {
+    "leveringNormaal": 0.5786633065807232,
+    "leveringDal": 0.5669198941870718,
+    "terugleveringNormaal": 0.636838007328282,
+    "terugleveringDal": 0.5917621731184742
+  },
+  "2026-05-29": {
+    "leveringNormaal": 0.5765880184708587,
+    "leveringDal": 0.5655672157487519,
+    "terugleveringNormaal": 0.6295446175897499,
+    "terugleveringDal": 0.5917275547597423
+  },
+  "2026-05-30": {
+    "leveringNormaal": 0.5757033749505696,
+    "leveringDal": 0.5630448332749709,
+    "terugleveringNormaal": 0.6268204456262109,
+    "terugleveringDal": 0.5818037389847108
+  },
+  "2026-05-31": {
+    "leveringNormaal": 0.5757033749505696,
+    "leveringDal": 0.5595583854669172,
+    "terugleveringNormaal": 0.6268204456262109,
+    "terugleveringDal": 0.5649552743991214
+  },
+  "2026-06-01": {
+    "leveringNormaal": 0.5744804356726189,
+    "leveringDal": 0.5572774774688506,
+    "terugleveringNormaal": 0.6221273283989118,
+    "terugleveringDal": 0.5574554345103957
+  },
+  "2026-06-02": {
+    "leveringNormaal": 0.5722774225045122,
+    "leveringDal": 0.5559603302613167,
+    "terugleveringNormaal": 0.6146602312628545,
+    "terugleveringDal": 0.557417528712593
+  },
+  "2026-06-03": {
+    "leveringNormaal": 0.5701141464273278,
+    "leveringDal": 0.5546116008584658,
+    "terugleveringNormaal": 0.6071557053303327,
+    "terugleveringDal": 0.557378453810411
+  },
+  "2026-06-04": {
+    "leveringNormaal": 0.5680670567838546,
+    "leveringDal": 0.5532593574599365,
+    "terugleveringNormaal": 0.5996853916124082,
+    "terugleveringDal": 0.5573402379236901
+  },
+  "2026-06-05": {
+    "leveringNormaal": 0.5660508606935541,
+    "leveringDal": 0.5518988253255432,
+    "terugleveringNormaal": 0.5922695577421891,
+    "terugleveringDal": 0.5573020560148946
+  },
+  "2026-06-06": {
+    "leveringNormaal": 0.5651663755039423,
+    "leveringDal": 0.5494135781303793,
+    "terugleveringNormaal": 0.5892260952657513,
+    "terugleveringDal": 0.547849796530829
+  },
+  "2026-06-07": {
+    "leveringNormaal": 0.5651663755039423,
+    "leveringDal": 0.5459865158117508,
+    "terugleveringNormaal": 0.5892260952657513,
+    "terugleveringDal": 0.5308448609771323
+  },
+  "2026-06-08": {
+    "leveringNormaal": 0.5639137612912607,
+    "leveringDal": 0.5436771639620351,
+    "terugleveringNormaal": 0.5847822222998513,
+    "terugleveringDal": 0.5226851427870818
+  },
+  "2026-06-09": {
+    "leveringNormaal": 0.5617867998750743,
+    "leveringDal": 0.5423085771773034,
+    "terugleveringNormaal": 0.5772644801767576,
+    "terugleveringDal": 0.5226448431320012
+  },
+  "2026-06-10": {
+    "leveringNormaal": 0.5597581829597992,
+    "leveringDal": 0.5409214565079947,
+    "terugleveringNormaal": 0.5697341236058961,
+    "terugleveringDal": 0.5226035985756873
+  },
+  "2026-06-11": {
+    "leveringNormaal": 0.5578051122674695,
+    "leveringDal": 0.5395353749059131,
+    "terugleveringNormaal": 0.5622575149520866,
+    "terugleveringDal": 0.522563542569568
+  },
+  "2026-06-12": {
+    "leveringNormaal": 0.5558489172204719,
+    "leveringDal": 0.5381409090804841,
+    "terugleveringNormaal": 0.5548710288567312,
+    "terugleveringDal": 0.5225239030615436
+  },
+  "2026-06-13": {
+    "leveringNormaal": 0.5549534742841387,
+    "leveringDal": 0.5357021900965903,
+    "terugleveringNormaal": 0.5515700269081184,
+    "terugleveringDal": 0.513740736064077
+  },
+  "2026-06-14": {
+    "leveringNormaal": 0.5549534742841387,
+    "leveringDal": 0.5322319164156889,
+    "terugleveringNormaal": 0.5515700269081184,
+    "terugleveringDal": 0.4969195608500995
+  },
+  "2026-06-15": {
+    "leveringNormaal": 0.5537304206817945,
+    "leveringDal": 0.5298063418639701,
+    "terugleveringNormaal": 0.5474546281243645,
+    "terugleveringDal": 0.4882720284902087
+  },
+  "2026-06-16": {
+    "leveringNormaal": 0.5515320182770803,
+    "leveringDal": 0.5284013441633768,
+    "terugleveringNormaal": 0.540006594793607,
+    "terugleveringDal": 0.48823066797867376
+  },
+  "2026-06-17": {
+    "leveringNormaal": 0.5495140730666063,
+    "leveringDal": 0.5269934764734868,
+    "terugleveringNormaal": 0.5325355210641078,
+    "terugleveringDal": 0.48818865012300705
+  },
+  "2026-06-18": {
+    "leveringNormaal": 0.5475228391166239,
+    "leveringDal": 0.5255763869779017,
+    "terugleveringNormaal": 0.5250919210068473,
+    "terugleveringDal": 0.4881480182609794
+  },
+  "2026-06-19": {
+    "leveringNormaal": 0.5454079368892555,
+    "leveringDal": 0.5241462117782231,
+    "terugleveringNormaal": 0.5177360106650646,
+    "terugleveringDal": 0.4881080036951372
+  },
+  "2026-06-20": {
+    "leveringNormaal": 0.5444256566294242,
+    "leveringDal": 0.5217088540584518,
+    "terugleveringNormaal": 0.5141791405241435,
+    "terugleveringDal": 0.4799600045550477
+  },
+  "2026-06-21": {
+    "leveringNormaal": 0.5444256566294242,
+    "leveringDal": 0.5182183600799902,
+    "terugleveringNormaal": 0.5141791405241435,
+    "terugleveringDal": 0.4632813121950245
+  },
+  "2026-06-22": {
+    "leveringNormaal": 0.5433067994769788,
+    "leveringDal": 0.515736499522647,
+    "terugleveringNormaal": 0.5103841981587204,
+    "terugleveringDal": 0.454141480817357
+  },
+  "2026-06-23": {
+    "leveringNormaal": 0.5412080711336394,
+    "leveringDal": 0.5143370254814651,
+    "terugleveringNormaal": 0.5030090416681516,
+    "terugleveringDal": 0.45410045453358194
+  },
+  "2026-06-24": {
+    "leveringNormaal": 0.5391429379420722,
+    "leveringDal": 0.512942631311293,
+    "terugleveringNormaal": 0.4956009110360131,
+    "terugleveringDal": 0.45405885395275253
+  },
+  "2026-06-25": {
+    "leveringNormaal": 0.5370082103030187,
+    "leveringDal": 0.5115174535525129,
+    "terugleveringNormaal": 0.48820187246401386,
+    "terugleveringDal": 0.45401879845715704
+  },
+  "2026-06-26": {
+    "leveringNormaal": 0.534835120696504,
+    "leveringDal": 0.5100857184384662,
+    "terugleveringNormaal": 0.4808795039027884,
+    "terugleveringDal": 0.4539798097223657
+  },
+  "2026-06-27": {
+    "leveringNormaal": 0.5338425310129857,
+    "leveringDal": 0.5076549195458424,
+    "terugleveringNormaal": 0.4770657469289934,
+    "terugleveringDal": 0.4464311638583054
+  },
+  "2026-06-28": {
+    "leveringNormaal": 0.5338425310129857,
+    "leveringDal": 0.5042518159035445,
+    "terugleveringNormaal": 0.4770657469289934,
+    "terugleveringDal": 0.4298614973824092
+  },
+  "2026-06-29": {
+    "leveringNormaal": 0.5327222418397021,
+    "leveringDal": 0.5018575127661324,
+    "terugleveringNormaal": 0.4735929502437601,
+    "terugleveringDal": 0.42024009207892676
+  },
+  "2026-06-30": {
+    "leveringNormaal": 0.5306782561416515,
+    "leveringDal": 0.5004771038024755,
+    "terugleveringNormaal": 0.46632584158216284,
+    "terugleveringDal": 0.4202013197158828
+  },
+  "2026-07-01": {
+    "leveringNormaal": 0.5285243709979891,
+    "leveringDal": 0.4990934400225521,
+    "terugleveringNormaal": 0.4590605828612969,
+    "terugleveringDal": 0.42016238843513026
+  },
+  "2026-07-02": {
+    "leveringNormaal": 0.5263251703500058,
+    "leveringDal": 0.49768065794217536,
+    "terugleveringNormaal": 0.45182837633397716,
+    "terugleveringDal": 0.42012511964822796
+  },
+  "2026-07-03": {
+    "leveringNormaal": 0.5242535095119271,
+    "leveringDal": 0.4962704825421742,
+    "terugleveringNormaal": 0.4446783097982875,
+    "terugleveringDal": 0.4200892405030356
+  },
+  "2026-07-04": {
+    "leveringNormaal": 0.5232722571108201,
+    "leveringDal": 0.4938820136453518,
+    "terugleveringNormaal": 0.44069517350083587,
+    "terugleveringDal": 0.41327070371578484
+  },
+  "2026-07-05": {
+    "leveringNormaal": 0.5232722571108201,
+    "leveringDal": 0.49038790987003966,
+    "terugleveringNormaal": 0.44069517350083587,
+    "terugleveringDal": 0.39710767229710736
+  },
+  "2026-07-06": {
+    "leveringNormaal": 0.5221858358481916,
+    "leveringDal": 0.4878981044094882,
+    "terugleveringNormaal": 0.4375631999410539,
+    "terugleveringDal": 0.3871915072068247
+  },
+  "2026-07-07": {
+    "leveringNormaal": 0.5200886597661823,
+    "leveringDal": 0.4865454828166723,
+    "terugleveringNormaal": 0.43046599769506194,
+    "terugleveringDal": 0.3871570573875058
+  },
+  "2026-07-08": {
+    "leveringNormaal": 0.5179306098502057,
+    "leveringDal": 0.4851658238106501,
+    "terugleveringNormaal": 0.4233658614720154,
+    "terugleveringDal": 0.38712283603963255
+  },
+  "2026-07-09": {
+    "leveringNormaal": 0.5158723295576292,
+    "leveringDal": 0.4837700690176467,
+    "terugleveringNormaal": 0.4162729038941424,
+    "terugleveringDal": 0.38708996331213824
+  },
+  "2026-07-10": {
+    "leveringNormaal": 0.5137694283708419,
+    "leveringDal": 0.4823816663763035,
+    "terugleveringNormaal": 0.4092455012174333,
+    "terugleveringDal": 0.38705846517654185
+  },
+  "2026-07-11": {
+    "leveringNormaal": 0.5126525509395169,
+    "leveringDal": 0.48003585916376096,
+    "terugleveringNormaal": 0.405081013242128,
+    "terugleveringDal": 0.380852152241012
+  },
+  "2026-07-12": {
+    "leveringNormaal": 0.5126525509395169,
+    "leveringDal": 0.47659786323689796,
+    "terugleveringNormaal": 0.405081013242128,
+    "terugleveringDal": 0.36485606414358407
+  },
+  "2026-07-13": {
+    "leveringNormaal": 0.5116055668344134,
+    "leveringDal": 0.47412830891685687,
+    "terugleveringNormaal": 0.4022114939729818,
+    "terugleveringDal": 0.3544836723649024
+  },
+  "2026-07-14": {
+    "leveringNormaal": 0.5095345242221168,
+    "leveringDal": 0.47277854035344113,
+    "terugleveringNormaal": 0.3951271910240907,
+    "terugleveringDal": 0.3544540043430273
+  },
+  "2026-07-15": {
+    "leveringNormaal": 0.5074722792951345,
+    "leveringDal": 0.47138689320320626,
+    "terugleveringNormaal": 0.38801504450044066,
+    "terugleveringDal": 0.3544245523938416
+  },
+  "2026-07-16": {
+    "leveringNormaal": 0.5054098802122429,
+    "leveringDal": 0.4699745293754261,
+    "terugleveringNormaal": 0.3808771553314396,
+    "terugleveringDal": 0.3543961195271759
+  },
+  "2026-07-17": {
+    "leveringNormaal": 0.5032545170273756,
+    "leveringDal": 0.4685857942029748,
+    "terugleveringNormaal": 0.3737968099262101,
+    "terugleveringDal": 0.3543688174091512
+  },
+  "2026-07-18": {
+    "leveringNormaal": 0.5021409763975482,
+    "leveringDal": 0.46625807444184625,
+    "terugleveringNormaal": 0.3693479854476407,
+    "terugleveringDal": 0.34862981508051033
+  },
+  "2026-07-19": {
+    "leveringNormaal": 0.5021409763975482,
+    "leveringDal": 0.4628426388669828,
+    "terugleveringNormaal": 0.3693479854476407,
+    "terugleveringDal": 0.3324832451256087
+  },
+  "2026-07-20": {
+    "leveringNormaal": 0.5011037047004082,
+    "leveringDal": 0.4603823693546458,
+    "terugleveringNormaal": 0.3667115637028962,
+    "terugleveringDal": 0.32148202514462804
+  },
+  "2026-07-21": {
+    "leveringNormaal": 0.49905053067770205,
+    "leveringDal": 0.4590398880726412,
+    "terugleveringNormaal": 0.3595835485550656,
+    "terugleveringDal": 0.3214574209386929
+  },
+  "2026-07-22": {
+    "leveringNormaal": 0.4970646502762362,
+    "leveringDal": 0.45767892602533555,
+    "terugleveringNormaal": 0.35246873494520914,
+    "terugleveringDal": 0.32143359529371746
+  },
+  "2026-07-23": {
+    "leveringNormaal": 0.4949574900554152,
+    "leveringDal": 0.4563007839454352,
+    "terugleveringNormaal": 0.34536132185445223,
+    "terugleveringDal": 0.32141079839497
+  },
+  "2026-07-24": {
+    "leveringNormaal": 0.49281318142718616,
+    "leveringDal": 0.4549343397691377,
+    "terugleveringNormaal": 0.3383380648139843,
+    "terugleveringDal": 0.3213890660880325
+  },
+  "2026-07-25": {
+    "leveringNormaal": 0.49178418741689234,
+    "leveringDal": 0.4527274031034466,
+    "terugleveringNormaal": 0.3336877584982269,
+    "terugleveringDal": 0.3162558851509192
+  },
+  "2026-07-26": {
+    "leveringNormaal": 0.49178418741689234,
+    "leveringDal": 0.44936697407882736,
+    "terugleveringNormaal": 0.3336877584982269,
+    "terugleveringDal": 0.30033535046318643
+  },
+  "2026-07-27": {
+    "leveringNormaal": 0.4907185643831309,
+    "leveringDal": 0.4468286741412623,
+    "terugleveringNormaal": 0.3313373382353058,
+    "terugleveringDal": 0.2889688686019592
+  },
+  "2026-07-28": {
+    "leveringNormaal": 0.48863462914597505,
+    "leveringDal": 0.4454864269432701,
+    "terugleveringNormaal": 0.32430563439781057,
+    "terugleveringDal": 0.2889503974508405
+  },
+  "2026-07-29": {
+    "leveringNormaal": 0.48666315676766936,
+    "leveringDal": 0.4441299873593898,
+    "terugleveringNormaal": 0.3173030526303452,
+    "terugleveringDal": 0.2889328797129739
+  },
+  "2026-07-30": {
+    "leveringNormaal": 0.4845786927858445,
+    "leveringDal": 0.4427652558200983,
+    "terugleveringNormaal": 0.31031300900755565,
+    "terugleveringDal": 0.28891629104855077
+  },
+  "2026-07-31": {
+    "leveringNormaal": 0.4824839133143916,
+    "leveringDal": 0.4414074732161814,
+    "terugleveringNormaal": 0.3034171565668984,
+    "terugleveringDal": 0.288900482496376
+  },
+  "2026-08-01": {
+    "leveringNormaal": 0.48145939443215086,
+    "leveringDal": 0.4392025601538813,
+    "terugleveringNormaal": 0.2986208550152741,
+    "terugleveringDal": 0.2843911937318523
+  },
+  "2026-08-02": {
+    "leveringNormaal": 0.48145939443215086,
+    "leveringDal": 0.4358663822189487,
+    "terugleveringNormaal": 0.2986208550152741,
+    "terugleveringDal": 0.2688395529038503
+  },
+  "2026-08-03": {
+    "leveringNormaal": 0.4804404681387851,
+    "leveringDal": 0.4333731028329666,
+    "terugleveringNormaal": 0.2965647166158933,
+    "terugleveringDal": 0.25725414142254793
+  },
+  "2026-08-04": {
+    "leveringNormaal": 0.4783864771913416,
+    "leveringDal": 0.4320443907706059,
+    "terugleveringNormaal": 0.28969153713621376,
+    "terugleveringDal": 0.25724080086065865
+  },
+  "2026-08-05": {
+    "leveringNormaal": 0.4763844655648191,
+    "leveringDal": 0.43068550101554376,
+    "terugleveringNormaal": 0.2828591919722375,
+    "terugleveringDal": 0.2572284517864141
+  },
+  "2026-08-06": {
+    "leveringNormaal": 0.47432044089940234,
+    "leveringDal": 0.42931479182292454,
+    "terugleveringNormaal": 0.27604303752215603,
+    "terugleveringDal": 0.25721665422448997
+  },
+  "2026-08-07": {
+    "leveringNormaal": 0.4722474045102259,
+    "leveringDal": 0.4279293840062183,
+    "terugleveringNormaal": 0.2693459739338791,
+    "terugleveringDal": 0.25720544809980717
+  },
+  "2026-08-08": {
+    "leveringNormaal": 0.4711604174875976,
+    "leveringDal": 0.425634863011302,
+    "terugleveringNormaal": 0.26448904039414306,
+    "terugleveringDal": 0.25335466095302456
+  },
+  "2026-08-09": {
+    "leveringNormaal": 0.4711604174875976,
+    "leveringDal": 0.4221585845016393,
+    "terugleveringNormaal": 0.26448904039414306,
+    "terugleveringDal": 0.23846499707791258
+  },
+  "2026-08-10": {
+    "leveringNormaal": 0.47015131153839834,
+    "leveringDal": 0.4195718403422217,
+    "terugleveringNormaal": 0.26276293720255756,
+    "terugleveringDal": 0.22698716919021328
+  },
+  "2026-08-11": {
+    "leveringNormaal": 0.4680040745744317,
+    "leveringDal": 0.4181771004532098,
+    "terugleveringNormaal": 0.2562529494575781,
+    "terugleveringDal": 0.22697845263323088
+  },
+  "2026-08-12": {
+    "leveringNormaal": 0.46578982599484087,
+    "leveringDal": 0.4167583198551186,
+    "terugleveringNormaal": 0.24981162605896667,
+    "terugleveringDal": 0.2269708638814151
+  },
+  "2026-08-13": {
+    "leveringNormaal": 0.46353066956607836,
+    "leveringDal": 0.41534465262618564,
+    "terugleveringNormaal": 0.2434019341456854,
+    "terugleveringDal": 0.22696377519498398
+  },
+  "2026-08-14": {
+    "leveringNormaal": 0.46126672031334714,
+    "leveringDal": 0.41391557741077883,
+    "terugleveringNormaal": 0.23711494255959012,
+    "terugleveringDal": 0.22695689573258251
+  },
+  "2026-08-15": {
+    "leveringNormaal": 0.4600064550864222,
+    "leveringDal": 0.41160382792144384,
+    "terugleveringNormaal": 0.2323701139386955,
+    "terugleveringDal": 0.22378504087588505
+  },
+  "2026-08-16": {
+    "leveringNormaal": 0.4600064550864222,
+    "leveringDal": 0.40807773308645434,
+    "terugleveringNormaal": 0.2323701139386955,
+    "terugleveringDal": 0.20989527354545193
+  },
+  "2026-08-17": {
+    "leveringNormaal": 0.4589781678065359,
+    "leveringDal": 0.40540313890001056,
+    "terugleveringNormaal": 0.23096594917518126,
+    "terugleveringDal": 0.1988439512161655
+  },
+  "2026-08-18": {
+    "leveringNormaal": 0.45668047884132185,
+    "leveringDal": 0.4039703309233209,
+    "terugleveringNormaal": 0.224935553061288,
+    "terugleveringDal": 0.1988395279382794
+  },
+  "2026-08-19": {
+    "leveringNormaal": 0.45426888829973294,
+    "leveringDal": 0.40251083402174126,
+    "terugleveringNormaal": 0.21897801943829973,
+    "terugleveringDal": 0.1988360059078806
+  },
+  "2026-08-20": {
+    "leveringNormaal": 0.4517896766179561,
+    "leveringDal": 0.4010504558398742,
+    "terugleveringNormaal": 0.2130618123779112,
+    "terugleveringDal": 0.19883266400535662
+  },
+  "2026-08-21": {
+    "leveringNormaal": 0.44925039810032713,
+    "leveringDal": 0.3995826062086654,
+    "terugleveringNormaal": 0.20723765715922116,
+    "terugleveringDal": 0.1988292016116305
+  },
+  "2026-08-22": {
+    "leveringNormaal": 0.44780100226118175,
+    "leveringDal": 0.3971795912961741,
+    "terugleveringNormaal": 0.2026661656551396,
+    "terugleveringDal": 0.19624669701282024
+  },
+  "2026-08-23": {
+    "leveringNormaal": 0.44780100226118175,
+    "leveringDal": 0.3934552375478733,
+    "terugleveringNormaal": 0.2026661656551396,
+    "terugleveringDal": 0.1833245096487805
+  },
+  "2026-08-24": {
+    "leveringNormaal": 0.4467645985291063,
+    "leveringDal": 0.39071091448277384,
+    "terugleveringNormaal": 0.20152481151248608,
+    "terugleveringDal": 0.17269507117093053
+  },
+  "2026-08-25": {
+    "leveringNormaal": 0.4444180053875852,
+    "leveringDal": 0.3893441125044952,
+    "terugleveringNormaal": 0.1958987787067583,
+    "terugleveringDal": 0.17269299563010648
+  },
+  "2026-08-26": {
+    "leveringNormaal": 0.4420213747914339,
+    "leveringDal": 0.387953633795574,
+    "terugleveringNormaal": 0.19033411593720145,
+    "terugleveringDal": 0.17269139921078264
+  },
+  "2026-08-27": {
+    "leveringNormaal": 0.43958719471613106,
+    "leveringDal": 0.38652331279522123,
+    "terugleveringNormaal": 0.1848273571485216,
+    "terugleveringDal": 0.17268982005891534
+  },
+  "2026-08-28": {
+    "leveringNormaal": 0.43705244978990165,
+    "leveringDal": 0.3850630806456431,
+    "terugleveringNormaal": 0.17940896751772348,
+    "terugleveringDal": 0.17268815817171704
+  },
+  "2026-08-29": {
+    "leveringNormaal": 0.4355468797378846,
+    "leveringDal": 0.3826909389284503,
+    "terugleveringNormaal": 0.17501218810530964,
+    "terugleveringDal": 0.17060135117712535
+  },
+  "2026-08-30": {
+    "leveringNormaal": 0.4355468797378846,
+    "leveringDal": 0.3789080813251878,
+    "terugleveringNormaal": 0.17501218810530964,
+    "terugleveringDal": 0.15857031783338618
+  },
+  "2026-08-31": {
+    "leveringNormaal": 0.43446564010405836,
+    "leveringDal": 0.3760753457771104,
+    "terugleveringNormaal": 0.17409292030994666,
+    "terugleveringDal": 0.14836558859159288
+  },
+  "2026-09-01": {
+    "leveringNormaal": 0.43198434884104553,
+    "leveringDal": 0.3746954712570473,
+    "terugleveringNormaal": 0.1688418400840477,
+    "terugleveringDal": 0.14836434802355158
+  },
+  "2026-09-02": {
+    "leveringNormaal": 0.4294571903735302,
+    "leveringDal": 0.37329132877920007,
+    "terugleveringNormaal": 0.16363915960439676,
+    "terugleveringDal": 0.1483633777632721
+  },
+  "2026-09-03": {
+    "leveringNormaal": 0.42687868347066676,
+    "leveringDal": 0.37185288070453176,
+    "terugleveringNormaal": 0.1585037969582924,
+    "terugleveringDal": 0.1483623926673845
+  },
+  "2026-09-04": {
+    "leveringNormaal": 0.4242735691380436,
+    "leveringDal": 0.3703933110233363,
+    "terugleveringNormaal": 0.15346287689445884,
+    "terugleveringDal": 0.14836140757129984
+  },
+  "2026-09-05": {
+    "leveringNormaal": 0.4227078057671661,
+    "leveringDal": 0.36805812219308076,
+    "terugleveringNormaal": 0.14925256957348063,
+    "terugleveringDal": 0.14669558579274272
+  },
+  "2026-09-06": {
+    "leveringNormaal": 0.4227078057671661,
+    "leveringDal": 0.3642022485279151,
+    "terugleveringNormaal": 0.14925256957348063,
+    "terugleveringDal": 0.13552302842210884
+  },
+  "2026-09-07": {
+    "leveringNormaal": 0.42158460510894635,
+    "leveringDal": 0.3612061984806974,
+    "terugleveringNormaal": 0.14852955554816563,
+    "terugleveringDal": 0.12583129548416358
+  },
+  "2026-09-08": {
+    "leveringNormaal": 0.4188662587146467,
+    "leveringDal": 0.35978633113874586,
+    "terugleveringNormaal": 0.14368614941850055,
+    "terugleveringDal": 0.1258303208020832
+  },
+  "2026-09-09": {
+    "leveringNormaal": 0.4160670297620176,
+    "leveringDal": 0.35835589046889504,
+    "terugleveringNormaal": 0.1388915194176338,
+    "terugleveringDal": 0.1258295083455506
+  },
+  "2026-09-10": {
+    "leveringNormaal": 0.41327939740268327,
+    "leveringDal": 0.3569119642727542,
+    "terugleveringNormaal": 0.13417423563721365,
+    "terugleveringDal": 0.1258287084700912
+  },
+  "2026-09-11": {
+    "leveringNormaal": 0.4105362035682783,
+    "leveringDal": 0.35544822180017466,
+    "terugleveringNormaal": 0.1295417327580832,
+    "terugleveringDal": 0.12582789601380104
+  },
+  "2026-09-12": {
+    "leveringNormaal": 0.40891096866420895,
+    "leveringDal": 0.35308473089783343,
+    "terugleveringNormaal": 0.12556442312829635,
+    "terugleveringDal": 0.12452898372896061
+  },
+  "2026-09-13": {
+    "leveringNormaal": 0.40891096866420895,
+    "leveringDal": 0.34892409937986835,
+    "terugleveringNormaal": 0.12556442312829635,
+    "terugleveringDal": 0.1142600640187912
+  },
+  "2026-09-14": {
+    "leveringNormaal": 0.40769839279479203,
+    "leveringDal": 0.34552476196961607,
+    "terugleveringNormaal": 0.12500554066810546,
+    "terugleveringDal": 0.10515626209089413
+  },
+  "2026-09-15": {
+    "leveringNormaal": 0.40471218474413984,
+    "leveringDal": 0.3441242935434533,
+    "terugleveringNormaal": 0.12055552832807179,
+    "terugleveringDal": 0.10515537281647803
+  },
+  "2026-09-16": {
+    "leveringNormaal": 0.40173578191587217,
+    "leveringDal": 0.34272430779278185,
+    "terugleveringNormaal": 0.11615640460757086,
+    "terugleveringDal": 0.10515446251595373
+  },
+  "2026-09-17": {
+    "leveringNormaal": 0.3988020205783819,
+    "leveringDal": 0.3413179208428794,
+    "terugleveringNormaal": 0.11184472121039489,
+    "terugleveringDal": 0.10515346275209796
+  },
+  "2026-09-18": {
+    "leveringNormaal": 0.3959016941329761,
+    "leveringDal": 0.3398863963631864,
+    "terugleveringNormaal": 0.10761011198102173,
+    "terugleveringDal": 0.10515248401377275
+  },
+  "2026-09-19": {
+    "leveringNormaal": 0.3941557860508711,
+    "leveringDal": 0.33750596232850705,
+    "terugleveringNormaal": 0.10390730754249343,
+    "terugleveringDal": 0.10416703806749551
+  },
+  "2026-09-20": {
+    "leveringNormaal": 0.3941557860508711,
+    "leveringDal": 0.3331632483454174,
+    "terugleveringNormaal": 0.10390730754249343,
+    "terugleveringDal": 0.0948502347510846
+  },
+  "2026-09-21": {
+    "leveringNormaal": 0.3928585177357468,
+    "leveringDal": 0.32966136116564393,
+    "terugleveringNormaal": 0.10349260922968068,
+    "terugleveringDal": 0.08646147100554698
+  },
+  "2026-09-22": {
+    "leveringNormaal": 0.38959363107475614,
+    "leveringDal": 0.32829929069005565,
+    "terugleveringNormaal": 0.09950339146683246,
+    "terugleveringDal": 0.08646048860248437
+  },
+  "2026-09-23": {
+    "leveringNormaal": 0.38639228184851737,
+    "leveringDal": 0.3269028193906096,
+    "terugleveringNormaal": 0.09557615183769239,
+    "terugleveringDal": 0.08645958023821011
+  },
+  "2026-09-24": {
+    "leveringNormaal": 0.3832048091147231,
+    "leveringDal": 0.3254966971137546,
+    "terugleveringNormaal": 0.09176977836650013,
+    "terugleveringDal": 0.08645857190513784
+  },
+  "2026-09-25": {
+    "leveringNormaal": 0.3799457990210286,
+    "leveringDal": 0.32406123002327986,
+    "terugleveringNormaal": 0.08806544145233491,
+    "terugleveringDal": 0.0864574808894281
+  },
+  "2026-09-26": {
+    "leveringNormaal": 0.377815601712351,
+    "leveringDal": 0.3216182131590487,
+    "terugleveringNormaal": 0.08479844597384735,
+    "terugleveringDal": 0.08575870191039082
+  },
+  "2026-09-27": {
+    "leveringNormaal": 0.377815601712351,
+    "leveringDal": 0.31712552792861454,
+    "terugleveringNormaal": 0.08479844597384735,
+    "terugleveringDal": 0.07773805398279258
+  },
+  "2026-09-28": {
+    "leveringNormaal": 0.37646314151442156,
+    "leveringDal": 0.3136451459736671,
+    "terugleveringNormaal": 0.0845136295417263,
+    "terugleveringDal": 0.07048757552532982
+  },
+  "2026-09-29": {
+    "leveringNormaal": 0.37286045758035224,
+    "leveringDal": 0.3122710670108757,
+    "terugleveringNormaal": 0.08115456894292397,
+    "terugleveringDal": 0.07048658999350345
+  },
+  "2026-09-30": {
+    "leveringNormaal": 0.3692281836220272,
+    "leveringDal": 0.31085712613552713,
+    "terugleveringNormaal": 0.07784381864376502,
+    "terugleveringDal": 0.07048578324834197
+  },
+  "2026-10-01": {
+    "leveringNormaal": 0.36570416376533504,
+    "leveringDal": 0.3094197811791888,
+    "terugleveringNormaal": 0.07466696352147205,
+    "terugleveringDal": 0.07048487654095764
+  },
+  "2026-10-02": {
+    "leveringNormaal": 0.36233549077845395,
+    "leveringDal": 0.30794750562964324,
+    "terugleveringNormaal": 0.07157268483213838,
+    "terugleveringDal": 0.07048376990900625
+  },
+  "2026-10-03": {
+    "leveringNormaal": 0.3600771210748082,
+    "leveringDal": 0.30550223144416,
+    "terugleveringNormaal": 0.06879426180494908,
+    "terugleveringDal": 0.07000488085200851
+  },
+  "2026-10-04": {
+    "leveringNormaal": 0.3600771210748082,
+    "leveringDal": 0.30086738850172073,
+    "terugleveringNormaal": 0.06879426180494908,
+    "terugleveringDal": 0.06326834253249929
+  },
+  "2026-10-05": {
+    "leveringNormaal": 0.35871750452832385,
+    "leveringDal": 0.297152362557312,
+    "terugleveringNormaal": 0.06859867828566263,
+    "terugleveringDal": 0.05709115098604755
+  },
+  "2026-10-06": {
+    "leveringNormaal": 0.35498720335871903,
+    "leveringDal": 0.29576065385158956,
+    "terugleveringNormaal": 0.06575319803985329,
+    "terugleveringDal": 0.057090151419359705
+  },
+  "2026-10-07": {
+    "leveringNormaal": 0.35127499217184305,
+    "leveringDal": 0.29434540888419936,
+    "terugleveringNormaal": 0.06292366050459514,
+    "terugleveringDal": 0.05708915185267187
+  },
+  "2026-10-08": {
+    "leveringNormaal": 0.34742040291137655,
+    "leveringDal": 0.29289934409797647,
+    "terugleveringNormaal": 0.060199481741450116,
+    "terugleveringDal": 0.05708814657964307
+  },
+  "2026-10-09": {
+    "leveringNormaal": 0.3436161179717083,
+    "leveringDal": 0.29141250481770153,
+    "terugleveringNormaal": 0.05750335583866026,
+    "terugleveringDal": 0.05708704705639635
+  },
+  "2026-10-10": {
+    "leveringNormaal": 0.34109077094125817,
+    "leveringDal": 0.2888549741240171,
+    "terugleveringNormaal": 0.055041144748383536,
+    "terugleveringDal": 0.0567457848811647
+  },
+  "2026-10-11": {
+    "leveringNormaal": 0.34109077094125817,
+    "leveringDal": 0.28374784680612425,
+    "terugleveringNormaal": 0.055041144748383536,
+    "terugleveringDal": 0.050818802694651034
+  },
+  "2026-10-12": {
+    "leveringNormaal": 0.33967565498554547,
+    "leveringDal": 0.2796790699868419,
+    "terugleveringNormaal": 0.05490307593448126,
+    "terugleveringDal": 0.045295481516494165
+  },
+  "2026-10-13": {
+    "leveringNormaal": 0.3356998167864271,
+    "leveringDal": 0.2782416779337136,
+    "terugleveringNormaal": 0.052393287876369675,
+    "terugleveringDal": 0.04529447747290311
+  },
+  "2026-10-14": {
+    "leveringNormaal": 0.3319804461233147,
+    "leveringDal": 0.27676180373675535,
+    "terugleveringNormaal": 0.04990369789309318,
+    "terugleveringDal": 0.045293282580559265
+  },
+  "2026-10-15": {
+    "leveringNormaal": 0.3278848367686952,
+    "leveringDal": 0.27527973161526986,
+    "terugleveringNormaal": 0.04753036092087198,
+    "terugleveringDal": 0.04529218311259182
+  },
+  "2026-10-16": {
+    "leveringNormaal": 0.3234808181042195,
+    "leveringDal": 0.2737891729954145,
+    "terugleveringNormaal": 0.0451927554370963,
+    "terugleveringDal": 0.045291083644624364
+  },
+  "2026-10-17": {
+    "leveringNormaal": 0.32041663467410736,
+    "leveringDal": 0.2711676573836826,
+    "terugleveringNormaal": 0.04304859746761066,
+    "terugleveringDal": 0.045058163961284814
+  },
+  "2026-10-18": {
+    "leveringNormaal": 0.32041663467410736,
+    "leveringDal": 0.26562002791675315,
+    "terugleveringNormaal": 0.04304859746761066,
+    "terugleveringDal": 0.039968313058232466
+  },
+  "2026-10-19": {
+    "leveringNormaal": 0.31898520263417884,
+    "leveringDal": 0.2611767384296237,
+    "terugleveringNormaal": 0.042957833604485254,
+    "terugleveringDal": 0.035233493192245176
+  },
+  "2026-10-20": {
+    "leveringNormaal": 0.3146545626174153,
+    "leveringDal": 0.25970454122603054,
+    "terugleveringNormaal": 0.040848822470117646,
+    "terugleveringDal": 0.03523239377284856
+  },
+  "2026-10-21": {
+    "leveringNormaal": 0.31057115445753686,
+    "leveringDal": 0.25816658927788455,
+    "terugleveringNormaal": 0.038768182884992786,
+    "terugleveringDal": 0.035231294353451945
+  },
+  "2026-10-22": {
+    "leveringNormaal": 0.30626354521950083,
+    "leveringDal": 0.25662684202205577,
+    "terugleveringNormaal": 0.036833122144088695,
+    "terugleveringDal": 0.035230184370578586
+  },
+  "2026-10-23": {
+    "leveringNormaal": 0.3018822050154935,
+    "leveringDal": 0.2551022276223419,
+    "terugleveringNormaal": 0.03494554030630637,
+    "terugleveringDal": 0.03522879567300509
+  },
+  "2026-10-24": {
+    "leveringNormaal": 0.2987025653862163,
+    "leveringDal": 0.25256028292617577,
+    "terugleveringNormaal": 0.03320999497967504,
+    "terugleveringDal": 0.03508287169084328
+  },
+  "2026-10-25": {
+    "leveringNormaal": 0.2987025653862163,
+    "leveringDal": 0.24697440561914147,
+    "terugleveringNormaal": 0.03320999497967504,
+    "terugleveringDal": 0.030998071785951514
+  },
+  "2026-10-26": {
+    "leveringNormaal": 0.2973508418316885,
+    "leveringDal": 0.24221305602547516,
+    "terugleveringNormaal": 0.0331546398014318,
+    "terugleveringDal": 0.027231327915391762
+  },
+  "2026-10-27": {
+    "leveringNormaal": 0.29282606222784296,
+    "leveringDal": 0.24075002368089457,
+    "terugleveringNormaal": 0.03148717189478176,
+    "terugleveringDal": 0.02723023125747828
+  },
+  "2026-10-28": {
+    "leveringNormaal": 0.2884016973125884,
+    "leveringDal": 0.23923817217432222,
+    "terugleveringNormaal": 0.02982867701857707,
+    "terugleveringDal": 0.027229131877968073
+  },
+  "2026-10-29": {
+    "leveringNormaal": 0.2838265300005149,
+    "leveringDal": 0.23768645424913648,
+    "terugleveringNormaal": 0.028309236387209637,
+    "terugleveringDal": 0.027227927112352366
+  },
+  "2026-10-30": {
+    "leveringNormaal": 0.27920512187627505,
+    "leveringDal": 0.2361186208498995,
+    "terugleveringNormaal": 0.026815414021598625,
+    "terugleveringDal": 0.027226433400988483
+  },
+  "2026-10-31": {
+    "leveringNormaal": 0.27571982383581767,
+    "leveringDal": 0.2334952256167407,
+    "terugleveringNormaal": 0.025445801361720522,
+    "terugleveringDal": 0.02713694000953561
+  },
+  "2026-11-01": {
+    "leveringNormaal": 0.27571982383581767,
+    "leveringDal": 0.22736053635527698,
+    "terugleveringNormaal": 0.025445801361720522,
+    "terugleveringDal": 0.023912505212352615
+  },
+  "2026-11-02": {
+    "leveringNormaal": 0.2743490623804789,
+    "leveringDal": 0.2221667906336636,
+    "terugleveringNormaal": 0.025412752607473978,
+    "terugleveringDal": 0.02095141352432442
+  },
+  "2026-11-03": {
+    "leveringNormaal": 0.2694234842757676,
+    "leveringDal": 0.2206233068662988,
+    "terugleveringNormaal": 0.0241133121600905,
+    "terugleveringDal": 0.02095031208046682
+  },
+  "2026-11-04": {
+    "leveringNormaal": 0.26460683047726996,
+    "leveringDal": 0.21902988265286846,
+    "terugleveringNormaal": 0.022807586730218585,
+    "terugleveringDal": 0.020949112789607507
+  },
+  "2026-11-05": {
+    "leveringNormaal": 0.2595306305221094,
+    "leveringDal": 0.21742744810598644,
+    "terugleveringNormaal": 0.021626309596190746,
+    "terugleveringDal": 0.02094791349874819
+  },
+  "2026-11-06": {
+    "leveringNormaal": 0.2542031241458523,
+    "leveringDal": 0.215785361584167,
+    "terugleveringNormaal": 0.02046047719055535,
+    "terugleveringDal": 0.020946714207888874
+  },
+  "2026-11-07": {
+    "leveringNormaal": 0.2499309730067247,
+    "leveringDal": 0.21295609295263535,
+    "terugleveringNormaal": 0.019402243971735105,
+    "terugleveringDal": 0.020892808455257646
+  },
+  "2026-11-08": {
+    "leveringNormaal": 0.2499309730067247,
+    "leveringDal": 0.20607744236261938,
+    "terugleveringNormaal": 0.019402243971735105,
+    "terugleveringDal": 0.01838744600182701
+  },
+  "2026-11-09": {
+    "leveringNormaal": 0.2485788687201878,
+    "leveringDal": 0.2001692453787581,
+    "terugleveringNormaal": 0.019382973833435187,
+    "terugleveringDal": 0.016093429899442672
+  },
+  "2026-11-10": {
+    "leveringNormaal": 0.24321969247085592,
+    "leveringDal": 0.1985142708767627,
+    "terugleveringNormaal": 0.018388080446827295,
+    "terugleveringDal": 0.01609232735716638
+  },
+  "2026-11-11": {
+    "leveringNormaal": 0.23803069148753497,
+    "leveringDal": 0.19681780283972933,
+    "terugleveringNormaal": 0.017375119949594675,
+    "terugleveringDal": 0.016091031370460498
+  },
+  "2026-11-12": {
+    "leveringNormaal": 0.23256771695873482,
+    "leveringDal": 0.19513234763026582,
+    "terugleveringNormaal": 0.01647960797107093,
+    "terugleveringDal": 0.016089930436670147
+  },
+  "2026-11-13": {
+    "leveringNormaal": 0.2268468695727714,
+    "leveringDal": 0.19340308793785518,
+    "terugleveringNormaal": 0.015584310144009688,
+    "terugleveringDal": 0.016088634449355654
+  },
+  "2026-11-14": {
+    "leveringNormaal": 0.2221870934081692,
+    "leveringDal": 0.1904810560174518,
+    "terugleveringNormaal": 0.014774859193181231,
+    "terugleveringDal": 0.01605601561974012
+  },
+  "2026-11-15": {
+    "leveringNormaal": 0.2221870934081692,
+    "leveringDal": 0.18293475655708338,
+    "terugleveringNormaal": 0.014774859193181231,
+    "terugleveringDal": 0.01410666719338474
+  },
+  "2026-11-16": {
+    "leveringNormaal": 0.22090921264734104,
+    "leveringDal": 0.1765710495557592,
+    "terugleveringNormaal": 0.01476351448978647,
+    "terugleveringDal": 0.012332971029990163
+  },
+  "2026-11-17": {
+    "leveringNormaal": 0.2150967353006378,
+    "leveringDal": 0.17485466000399952,
+    "terugleveringNormaal": 0.013994548004626286,
+    "terugleveringDal": 0.012331769326477686
+  },
+  "2026-11-18": {
+    "leveringNormaal": 0.20916821612052194,
+    "leveringDal": 0.1730874845085624,
+    "terugleveringNormaal": 0.013198897360220528,
+    "terugleveringDal": 0.01233037021491353
+  },
+  "2026-11-19": {
+    "leveringNormaal": 0.20325894659681434,
+    "leveringDal": 0.17126542354702923,
+    "terugleveringNormaal": 0.012509426118976947,
+    "terugleveringDal": 0.012328973567579301
+  },
+  "2026-11-20": {
+    "leveringNormaal": 0.1973657849841549,
+    "leveringDal": 0.16942831413098935,
+    "terugleveringNormaal": 0.01180382914409338,
+    "terugleveringDal": 0.012327774328856043
+  },
+  "2026-11-21": {
+    "leveringNormaal": 0.19246965586054413,
+    "leveringDal": 0.1665140173366448,
+    "terugleveringNormaal": 0.011169856348248224,
+    "terugleveringDal": 0.012307391429507944
+  },
+  "2026-11-22": {
+    "leveringNormaal": 0.19246965586054413,
+    "leveringDal": 0.15851183736548427,
+    "terugleveringNormaal": 0.011169856348248224,
+    "terugleveringDal": 0.010757619939209338
+  },
+  "2026-11-23": {
+    "leveringNormaal": 0.19125134451742354,
+    "leveringDal": 0.15160353476000718,
+    "terugleveringNormaal": 0.011163138171849982,
+    "terugleveringDal": 0.009362692715541653
+  },
+  "2026-11-24": {
+    "leveringNormaal": 0.18489457881349705,
+    "leveringDal": 0.1498510118050799,
+    "terugleveringNormaal": 0.010561856609843339,
+    "terugleveringDal": 0.009361195564372473
+  },
+  "2026-11-25": {
+    "leveringNormaal": 0.1785147780259625,
+    "leveringDal": 0.14798397509365266,
+    "terugleveringNormaal": 0.009923857284166455,
+    "terugleveringDal": 0.009359892670032803
+  },
+  "2026-11-26": {
+    "leveringNormaal": 0.1719810125409702,
+    "leveringDal": 0.14603683802284376,
+    "terugleveringNormaal": 0.009396158684545785,
+    "terugleveringDal": 0.009358296519010302
+  },
+  "2026-11-27": {
+    "leveringNormaal": 0.16582008373169865,
+    "leveringDal": 0.1440622885704606,
+    "terugleveringNormaal": 0.008847330512683074,
+    "terugleveringDal": 0.00935699643122791
+  },
+  "2026-11-28": {
+    "leveringNormaal": 0.1603018015394006,
+    "leveringDal": 0.14113650453302307,
+    "terugleveringNormaal": 0.008365395546034292,
+    "terugleveringDal": 0.00934437086423228
+  },
+  "2026-11-29": {
+    "leveringNormaal": 0.1603018015394006,
+    "leveringDal": 0.13266842507670917,
+    "terugleveringNormaal": 0.008365395546034292,
+    "terugleveringDal": 0.008145877917445548
+  },
+  "2026-11-30": {
+    "leveringNormaal": 0.15918412721088368,
+    "leveringDal": 0.1250988372820885,
+    "terugleveringNormaal": 0.008361569985888676,
+    "terugleveringDal": 0.007069338800317986
+  },
+  "2026-12-01": {
+    "leveringNormaal": 0.15226222654911836,
+    "leveringDal": 0.12326493168610918,
+    "terugleveringNormaal": 0.007903934564123388,
+    "terugleveringDal": 0.00706794115522019
+  },
+  "2026-12-02": {
+    "leveringNormaal": 0.14578521472217915,
+    "leveringDal": 0.12132806910570317,
+    "terugleveringNormaal": 0.007395324676779638,
+    "terugleveringDal": 0.007066740550239414
+  },
+  "2026-12-03": {
+    "leveringNormaal": 0.13901232641990344,
+    "leveringDal": 0.11933654108911053,
+    "terugleveringNormaal": 0.006991942376816291,
+    "terugleveringDal": 0.007065342198563487
+  },
+  "2026-12-04": {
+    "leveringNormaal": 0.1322438234457448,
+    "leveringDal": 0.11729746239784655,
+    "terugleveringNormaal": 0.006568590125377896,
+    "terugleveringDal": 0.0070640423674655116
+  },
+  "2026-12-05": {
+    "leveringNormaal": 0.1261460183071092,
+    "leveringDal": 0.11443868425364688,
+    "terugleveringNormaal": 0.006203253570973616,
+    "terugleveringDal": 0.007055982714369878
+  },
+  "2026-12-06": {
+    "leveringNormaal": 0.1261460183071092,
+    "leveringDal": 0.10559774082890008,
+    "terugleveringNormaal": 0.006203253570973616,
+    "terugleveringDal": 0.006114578989056141
+  },
+  "2026-12-07": {
+    "leveringNormaal": 0.1252532484623985,
+    "leveringDal": 0.09752539383363992,
+    "terugleveringNormaal": 0.006200953300289591,
+    "terugleveringDal": 0.005256449921174736
+  },
+  "2026-12-08": {
+    "leveringNormaal": 0.1181623136375009,
+    "leveringDal": 0.09560971210391606,
+    "terugleveringNormaal": 0.005831055431435687,
+    "terugleveringDal": 0.0052551513484187925
+  },
+  "2026-12-09": {
+    "leveringNormaal": 0.11126444573893222,
+    "leveringDal": 0.09359760615401484,
+    "terugleveringNormaal": 0.00539856587089637,
+    "terugleveringDal": 0.005253952706031473
+  },
+  "2026-12-10": {
+    "leveringNormaal": 0.10431340171990222,
+    "leveringDal": 0.09154567158724358,
+    "terugleveringNormaal": 0.005046657398473169,
+    "terugleveringDal": 0.005252852419280052
+  },
+  "2026-12-11": {
+    "leveringNormaal": 0.09724608328837843,
+    "leveringDal": 0.08943410452086362,
+    "terugleveringNormaal": 0.004675588822682753,
+    "terugleveringDal": 0.005251553321373638
+  },
+  "2026-12-12": {
+    "leveringNormaal": 0.09070296071639138,
+    "leveringDal": 0.08671522845963818,
+    "terugleveringNormaal": 0.004352185163803853,
+    "terugleveringDal": 0.005245920430433268
+  },
+  "2026-12-13": {
+    "leveringNormaal": 0.09070296071639138,
+    "leveringDal": 0.07776570079280694,
+    "terugleveringNormaal": 0.004352185163803853,
+    "terugleveringDal": 0.004424184931848819
+  },
+  "2026-12-14": {
+    "leveringNormaal": 0.09006834314571711,
+    "leveringDal": 0.06940724944153694,
+    "terugleveringNormaal": 0.004350772804368779,
+    "terugleveringDal": 0.0036829979619398896
+  },
+  "2026-12-15": {
+    "leveringNormaal": 0.08303634439932304,
+    "leveringDal": 0.06754300170107888,
+    "terugleveringNormaal": 0.004027486094654876,
+    "terugleveringDal": 0.0036814993888317294
+  },
+  "2026-12-16": {
+    "leveringNormaal": 0.07608698168946947,
+    "leveringDal": 0.06558851115066859,
+    "terugleveringNormaal": 0.003639449507877521,
+    "terugleveringDal": 0.003680100377093621
+  },
+  "2026-12-17": {
+    "leveringNormaal": 0.06920452190702732,
+    "leveringDal": 0.063620805385457,
+    "terugleveringNormaal": 0.003328232597552947,
+    "terugleveringDal": 0.0036787013653555127
+  },
+  "2026-12-18": {
+    "leveringNormaal": 0.062421959465274436,
+    "leveringDal": 0.06163299125662744,
+    "terugleveringNormaal": 0.002985631853035486,
+    "terugleveringDal": 0.003677302353617405
+  },
+  "2026-12-19": {
+    "leveringNormaal": 0.05569119566858196,
+    "leveringDal": 0.059185157363914755,
+    "terugleveringNormaal": 0.0026800368972894023,
+    "terugleveringDal": 0.0036730513955598267
+  },
+  "2026-12-20": {
+    "leveringNormaal": 0.05569119566858196,
+    "leveringDal": 0.050415360121405677,
+    "terugleveringNormaal": 0.0026800368972894023,
+    "terugleveringDal": 0.0028997718847448774
+  },
+  "2026-12-21": {
+    "leveringNormaal": 0.055301436590654465,
+    "leveringDal": 0.04163998945325244,
+    "terugleveringNormaal": 0.0026792052378052243,
+    "terugleveringDal": 0.002193728193749179
+  },
+  "2026-12-22": {
+    "leveringNormaal": 0.048259225643480674,
+    "leveringDal": 0.03976733149294003,
+    "terugleveringNormaal": 0.0023684344515234176,
+    "terugleveringDal": 0.0021922292677296717
+  },
+  "2026-12-23": {
+    "leveringNormaal": 0.04126816391623112,
+    "leveringDal": 0.03786192532025876,
+    "terugleveringNormaal": 0.001994694287265189,
+    "terugleveringDal": 0.0021907303417101646
+  },
+  "2026-12-24": {
+    "leveringNormaal": 0.03442575211173912,
+    "leveringDal": 0.035984685592837386,
+    "terugleveringNormaal": 0.0017062094580184042,
+    "terugleveringDal": 0.0021892309781579543
+  },
+  "2026-12-25": {
+    "leveringNormaal": 0.027828762221455344,
+    "leveringDal": 0.03420014819849065,
+    "terugleveringNormaal": 0.0013757326836951267,
+    "terugleveringDal": 0.0021875324142719326
+  },
+  "2026-12-26": {
+    "leveringNormaal": 0.027828762221455344,
+    "leveringDal": 0.02525281060933218,
+    "terugleveringNormaal": 0.0013757326836951267,
+    "terugleveringDal": 0.0014650442890852852
+  },
+  "2026-12-27": {
+    "leveringNormaal": 0.027828762221455344,
+    "leveringDal": 0.016309369637068583,
+    "terugleveringNormaal": 0.0013757326836951267,
+    "terugleveringDal": 0.0007425528128322239
+  },
+  "2026-12-28": {
+    "leveringNormaal": 0.02763288921356815,
+    "leveringDal": 0.007607703895093599,
+    "terugleveringNormaal": 0.0013752731645323532,
+    "terugleveringDal": 5.599989920018144e-06
+  },
+  "2026-12-29": {
+    "leveringNormaal": 0.02052715899343866,
+    "leveringDal": 0.005647809905158947,
+    "terugleveringNormaal": 0.001037990035295661,
+    "terugleveringDal": 3.099998450000775e-06
+  },
+  "2026-12-30": {
+    "leveringNormaal": 0.013397697537310163,
+    "leveringDal": 0.0036424541343459318,
+    "terugleveringNormaal": 0.0006396596802481671,
+    "terugleveringDal": 1.899999810000019e-06
+  },
+  "2026-12-31": {
+    "leveringNormaal": 0.006344571215772767,
+    "leveringDal": 0.0017351695260626964,
+    "terugleveringNormaal": 0.00034321640574419456,
+    "terugleveringDal": 1.099999560000176e-06
+  }
+}

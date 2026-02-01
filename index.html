@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Netting Transition Calculator</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f4f1;
+        --card: #ffffff;
+        --text: #1e1e1e;
+        --muted: #6b6b6b;
+        --accent: #0c5b6e;
+        --accent-2: #f4a261;
+        --border: #e2dfda;
+        --shadow: 0 8px 24px rgba(10, 10, 10, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(180deg, #f6f4f1, #efe9e1);
+        color: var(--text);
+      }
+
+      .wrap {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 32px 20px 60px;
+      }
+
+      header {
+        margin-bottom: 24px;
+      }
+
+      h1 {
+        margin: 0 0 6px;
+        font-size: 28px;
+        letter-spacing: 0.2px;
+      }
+
+      p.sub {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 18px;
+        box-shadow: var(--shadow);
+      }
+
+      label {
+        display: block;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        color: var(--muted);
+        margin-bottom: 6px;
+      }
+
+      input {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        font-size: 14px;
+      }
+
+      .actions {
+        margin-top: 16px;
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      button {
+        border: none;
+        border-radius: 10px;
+        padding: 10px 14px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      button.primary {
+        background: var(--accent);
+        color: #fff;
+      }
+
+      button.ghost {
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--text);
+      }
+
+      .status {
+        margin-top: 12px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 12px;
+        font-size: 14px;
+      }
+
+      thead th {
+        text-align: left;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        color: var(--muted);
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 8px;
+      }
+
+      tbody td {
+        padding: 10px 4px;
+        border-bottom: 1px solid #f0ede9;
+      }
+
+      tbody tr:nth-child(odd) {
+        background: #fbfaf8;
+      }
+
+      tfoot td {
+        padding-top: 12px;
+        font-weight: 600;
+      }
+
+      .right {
+        text-align: right;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: var(--accent-2);
+        color: #2d1b0a;
+        font-size: 11px;
+        margin-left: 8px;
+      }
+
+      details {
+        margin-top: 16px;
+      }
+
+      pre {
+        background: #1d1f21;
+        color: #f7f7f7;
+        padding: 12px;
+        border-radius: 10px;
+        overflow: auto;
+      }
+
+      @media (max-width: 700px) {
+        thead {
+          display: none;
+        }
+
+        table, tbody, tr, td {
+          display: block;
+          width: 100%;
+        }
+
+        tbody tr {
+          margin-bottom: 12px;
+          border: 1px solid var(--border);
+          border-radius: 12px;
+          padding: 10px;
+        }
+
+        tbody td {
+          border: none;
+          padding: 4px 0;
+        }
+
+        tbody td::before {
+          content: attr(data-label);
+          display: block;
+          font-size: 11px;
+          text-transform: uppercase;
+          letter-spacing: 0.4px;
+          color: var(--muted);
+          margin-bottom: 2px;
+        }
+
+        .right {
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <h1>Netting Transition Calculator</h1>
+        <p class="sub">Quickly test different scenarios and review the costs in a clear table.</p>
+      </header>
+
+      <section class="card">
+        <form id="calc-form">
+          <div class="grid">
+            <div>
+              <label for="leveringNormaal">Normal supply (kWh)</label>
+              <input id="leveringNormaal" name="leveringNormaal" type="number" step="1" min="0" />
+            </div>
+            <div>
+              <label for="leveringDal">Off-peak supply (kWh)</label>
+              <input id="leveringDal" name="leveringDal" type="number" step="1" min="0" />
+            </div>
+            <div>
+              <label for="terugleveringNormaal">Normal feed-in (kWh)</label>
+              <input id="terugleveringNormaal" name="terugleveringNormaal" type="number" step="1" min="0" />
+            </div>
+            <div>
+              <label for="terugleveringDal">Off-peak feed-in (kWh)</label>
+              <input id="terugleveringDal" name="terugleveringDal" type="number" step="1" min="0" />
+            </div>
+            <div>
+              <label for="startdatum">Start date</label>
+              <input id="startdatum" name="startdatum" type="date" />
+            </div>
+          </div>
+          <div class="actions">
+            <button class="primary" type="submit">Calculate</button>
+            <button class="ghost" type="button" id="fill-example">Use example</button>
+          </div>
+          <div class="status" id="status"></div>
+        </form>
+      </section>
+
+      <section class="card" style="margin-top: 20px;">
+        <h2 style="margin: 0 0 4px;">Cost overview</h2>
+        <p class="sub" id="summary">No calculation yet.</p>
+        <table id="result-table" style="display: none;">
+          <thead>
+            <tr>
+              <th>Tariff</th>
+              <th class="right">Price incl VAT</th>
+              <th class="right">Volume</th>
+              <th class="right">Total</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">Total annual costs for selected start date</td>
+              <td class="right" id="total-cell">&euro; 0,00</td>
+            </tr>
+          </tfoot>
+        </table>
+        <details>
+          <summary>JSON response</summary>
+          <pre id="raw-json"></pre>
+        </details>
+      </section>
+    </main>
+
+    <script>
+      const form = document.getElementById("calc-form");
+      const statusEl = document.getElementById("status");
+      const summaryEl = document.getElementById("summary");
+      const tableEl = document.getElementById("result-table");
+      const tbodyEl = tableEl.querySelector("tbody");
+      const totalCell = document.getElementById("total-cell");
+      const rawJsonEl = document.getElementById("raw-json");
+      const fillButton = document.getElementById("fill-example");
+      const baseUrl =
+        window.location.protocol === "file:"
+          ? "http://localhost:3000"
+          : window.location.origin;
+
+      const nfCurrency = new Intl.NumberFormat("nl-NL", {
+        style: "currency",
+        currency: "EUR",
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      });
+      const nfRate = new Intl.NumberFormat("nl-NL", {
+        style: "currency",
+        currency: "EUR",
+        minimumFractionDigits: 6,
+        maximumFractionDigits: 6,
+      });
+      const nfInt = new Intl.NumberFormat("nl-NL", {
+        maximumFractionDigits: 0,
+      });
+      const nfVolume = new Intl.NumberFormat("nl-NL", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      });
+
+      function setStatus(message, isError = false) {
+        statusEl.textContent = message;
+        statusEl.style.color = isError ? "#b42318" : "#6b6b6b";
+      }
+
+      function formatVolume(value) {
+        if (!Number.isFinite(value)) return "-";
+        if (Math.abs(value - Math.round(value)) < 1e-9) {
+          return nfInt.format(Math.round(value));
+        }
+        return nfVolume.format(value);
+      }
+
+      function parseNumber(value, label) {
+        const parsed = Number(value);
+        if (!Number.isFinite(parsed)) {
+          throw new Error(`Invalid value for ${label}`);
+        }
+        return parsed;
+      }
+
+      function getFormInput() {
+        return {
+          leveringNormaal: parseNumber(form.leveringNormaal.value, "leveringNormaal"),
+          leveringDal: parseNumber(form.leveringDal.value, "leveringDal"),
+          terugleveringNormaal: parseNumber(
+            form.terugleveringNormaal.value,
+            "terugleveringNormaal"
+          ),
+          terugleveringDal: parseNumber(form.terugleveringDal.value, "terugleveringDal"),
+          startdatum: form.startdatum.value,
+        };
+      }
+
+      async function fetchExample() {
+        const res = await fetch(`${baseUrl}/example`);
+        if (!res.ok) throw new Error("Could not fetch example data");
+        return res.json();
+      }
+
+      function renderTable(output) {
+        const volumes = output.volumes;
+        const tarieven = output.tarievenGebruikt;
+
+        const lvNormaalTotaal = Math.round(
+          volumes.leveringNormaal2026Gesaldeerd + volumes.leveringNormaal2027
+        );
+        const lvDalTotaal = Math.round(
+          volumes.leveringDal2026Gesaldeerd + volumes.leveringDal2027
+        );
+        const tlv2027 = Math.round(
+          volumes.terugleveringNormaal2027 + volumes.terugleveringDal2027
+        );
+        const totaalLevering = lvNormaalTotaal + lvDalTotaal;
+
+        const rows = [
+          {
+            label: "Variable supply costs NORMAL",
+            price: tarieven.variabelLeveringNormaal,
+            volume: lvNormaalTotaal,
+            total: output.kosten.variabelLeveringNormaal,
+          },
+          {
+            label: "Variable supply costs OFF-PEAK",
+            price: tarieven.variabelLeveringDal,
+            volume: lvDalTotaal,
+            total: output.kosten.variabelLeveringDal,
+          },
+          {
+            label: "Net feed-in compensation (per kWh, 2026)",
+            price: tarieven.nettoTerugleververgoeding2026,
+            volume: volumes.nettoTeruglevering2026,
+            total: output.kosten.nettoTerugleververgoeding2026,
+          },
+          {
+            label: "Feed-in compensation (from 2027)",
+            price: tarieven.terugleververgoeding2027,
+            volume: tlv2027,
+            total: output.kosten.terugleververgoeding2027,
+          },
+          {
+            label: "Feed-in costs (per day, 2026)",
+            price: tarieven.terugleverkosten2026PerDag,
+            volume: volumes.aantalDagen2026,
+            total: output.kosten.terugleverkosten2026,
+          },
+          {
+            label: "Feed-in costs (per kWh, 2027)",
+            price: tarieven.terugleverkosten2027,
+            volume: tlv2027,
+            total: output.kosten.terugleverkosten2027,
+          },
+          {
+            label: "Energy tax zone 1 (1 to 2,900 kWh)",
+            price: tarieven.energiebelasting,
+            volume: totaalLevering,
+            total: output.kosten.energiebelasting,
+          },
+        ];
+
+        tbodyEl.innerHTML = "";
+        rows.forEach((row) => {
+          const tr = document.createElement("tr");
+
+          const tdLabel = document.createElement("td");
+          tdLabel.textContent = row.label;
+          tr.appendChild(tdLabel);
+
+          const tdPrice = document.createElement("td");
+          tdPrice.className = "right";
+          tdPrice.textContent = nfRate.format(row.price);
+          tdPrice.setAttribute("data-label", "Price incl VAT");
+          tr.appendChild(tdPrice);
+
+          const tdVolume = document.createElement("td");
+          tdVolume.className = "right";
+          tdVolume.textContent = formatVolume(row.volume);
+          tdVolume.setAttribute("data-label", "Volume");
+          tr.appendChild(tdVolume);
+
+          const tdTotal = document.createElement("td");
+          tdTotal.className = "right";
+          tdTotal.textContent = nfCurrency.format(row.total);
+          tdTotal.setAttribute("data-label", "Total");
+          tr.appendChild(tdTotal);
+
+          tr.querySelectorAll("td").forEach((td, index) => {
+            if (index === 0) {
+              td.setAttribute("data-label", "Tariff");
+            }
+          });
+
+          tbodyEl.appendChild(tr);
+        });
+
+        tableEl.style.display = "table";
+        totalCell.textContent = nfCurrency.format(output.totaal);
+        summaryEl.textContent = `Start date ${output.input.startdatum} - total supply ${totaalLevering} kWh`;
+        rawJsonEl.textContent = JSON.stringify(output, null, 2);
+      }
+
+      async function calculate() {
+        setStatus("Calculating...");
+        const input = getFormInput();
+        if (!input.startdatum) {
+          throw new Error("Start date is required");
+        }
+
+        const res = await fetch(`${baseUrl}/calculate`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(input),
+        });
+
+        const data = await res.json();
+        if (!res.ok) {
+          throw new Error(data.error || "Unknown error");
+        }
+
+        renderTable(data);
+        setStatus("Calculation complete.");
+      }
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        try {
+          await calculate();
+        } catch (err) {
+          setStatus(err.message, true);
+        }
+      });
+
+      fillButton.addEventListener("click", async () => {
+        try {
+          const example = await fetchExample();
+          form.leveringNormaal.value = example.leveringNormaal;
+          form.leveringDal.value = example.leveringDal;
+          form.terugleveringNormaal.value = example.terugleveringNormaal;
+          form.terugleveringDal.value = example.terugleveringDal;
+          form.startdatum.value = example.startdatum;
+          setStatus("Example filled in.");
+        } catch (err) {
+          setStatus(err.message, true);
+        }
+      });
+
+      (async () => {
+        try {
+          const example = await fetchExample();
+          form.leveringNormaal.value = example.leveringNormaal;
+          form.leveringDal.value = example.leveringDal;
+          form.terugleveringNormaal.value = example.terugleveringNormaal;
+          form.terugleveringDal.value = example.terugleveringDal;
+          form.startdatum.value = example.startdatum;
+          await calculate();
+        } catch (err) {
+          setStatus("Could not load example.", true);
+        }
+      })();
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,38 @@
+{
+  "variabelLeveringNormaal": {
+    "exclBtw": 0.13,
+    "inclBtw": 0.1573,
+    "eenheid": "kWh"
+  },
+  "variabelLeveringDal": {
+    "exclBtw": 0.12,
+    "inclBtw": 0.1452,
+    "eenheid": "kWh"
+  },
+  "nettoTerugleververgoeding2026": {
+    "exclBtw": -0.15,
+    "inclBtw": -0.15,
+    "eenheid": "kWh",
+    "beschrijving": "Alleen bij Netto Teruglevering situatie"
+  },
+  "terugleververgoeding2027": {
+    "exclBtw": -0.065,
+    "inclBtw": -0.065,
+    "eenheid": "kWh",
+    "beschrijving": "50% van kaal Normaal tarief"
+  },
+  "terugleverkosten2027": {
+    "exclBtw": 0.05165,
+    "inclBtw": 0.0625,
+    "eenheid": "kWh",
+    "beschrijving": "Nieuwe component per 2027"
+  },
+  "energiebelasting": {
+    "zone1": {
+      "maxKwh": 2900,
+      "exclBtw": 0.10154,
+      "inclBtw": 0.12286,
+      "eenheid": "kWh"
+    }
+  }
+}
